@@ -23613,5 +23613,65 @@
     "recipientEmail": "careers@arbeitnow.nl",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-11-30T01:51:48.509Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-principal-backend-architect-rust-distributed-systems-travoom-1138338",
+    "company": "Travoom",
+    "title": "Principal Backend Architect â Rust & Distributed Systems",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@travoom.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-11-30T11:06:33.986Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/164924-general-manager-industrial-products-and-services-2",
+    "company": "Toptal",
+    "title": "General Manager, Industrial Products and Services",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-11-30T11:06:39.017Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/164917-manager-talent-partnerships",
+    "company": "Later",
+    "title": "Manager, Talent Partnerships",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-11-30T11:06:41.454Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/158114-site-reliability-engineer-5",
+    "company": "MaintainX",
+    "title": "Site Reliability Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-11-30T11:06:46.369Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/158097-principal-product-manager-crown-and-bridge",
+    "company": "Dandy",
+    "title": "Principal Product Manager, Crown and Bridge",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-11-30T11:06:51.302Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/start-to-finish-consulting-gmbh/head-of-growth-berlin-141414",
+    "company": "Start To Finish Consulting GmbH",
+    "title": "Head of Growth (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-11-30T11:06:56.378Z"
   }
 ]
