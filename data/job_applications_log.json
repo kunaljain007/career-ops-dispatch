@@ -23813,5 +23813,235 @@
     "recipientEmail": "careers@arbeitnow.com",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-12-01T01:08:47.822Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-international-audio-video-remote-mandarin-cantonese-interpreter-lsaweb-1138363",
+    "company": "LSAWeb",
+    "title": "International Audio/Video Remote Mandarin/Cantonese Interpreter",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@lsaweb.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:40:59.081Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-vice-president-technology-and-product-remote-m3usa-1138359",
+    "company": "M3USA",
+    "title": "Vice President, Technology and Product (Remote)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@m3usa.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:40:59.528Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-regional-director-of-clinical-operations-west-coast-remote-m3usa-1138356",
+    "company": "M3USA",
+    "title": "Regional Director of Clinical Operations (West Coast) - Remote",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@m3usa.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:40:59.792Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-principal-ai-architect-oleole-travoom-1138353",
+    "company": "Travoom",
+    "title": "Principal AI Architect â OleOle",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@travoom.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:00.212Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165324-senior-director-executive-director-global-regulatory-lead",
+    "company": "Immunome, Inc.",
+    "title": "Senior Director/Executive Director, Global Regulatory Lead",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:00.651Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165316-principal-statistical-programmer",
+    "company": "Immunome, Inc.",
+    "title": "Principal Statistical Programmer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:01.084Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165293-head-of-travel-advisory-community-dach",
+    "company": "TripActions",
+    "title": "Head of Travel Advisory & Community DACH",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:01.537Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165280-engineering-manager-18",
+    "company": "BJAK",
+    "title": "Engineering Manager",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:01.968Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165279-engineering-manager-ai-payments-app",
+    "company": "BJAK",
+    "title": "Engineering Manager - AI Payments App",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:02.463Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165278-engineering-manager-travel-fx-app",
+    "company": "BJAK",
+    "title": "Engineering Manager - Travel FX App",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:02.723Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165276-engineering-manager-wealth-management-app",
+    "company": "BJAK",
+    "title": "Engineering Manager - Wealth Management App",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-01T18:41:05.365Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165275-engineering-manager-stock-trading-app",
+    "company": "BJAK",
+    "title": "Engineering Manager - Stock Trading App",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:05.661Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165274-engineering-manager-ai-native-email-app",
+    "company": "BJAK",
+    "title": "Engineering Manager - AI-Native Email App",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:06.099Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165270-ceo-office-ai-neobank-app",
+    "company": "BJAK",
+    "title": "CEO Office - AI Neobank App",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:06.520Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165267-chief-of-staff-ai-neobank-app",
+    "company": "BJAK",
+    "title": "Chief of Staff - AI Neobank App",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:06.933Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165266-chief-of-staff-2",
+    "company": "BJAK",
+    "title": "Chief of Staff",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:07.201Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165263-strategy-operations-lead",
+    "company": "BJAK",
+    "title": "Strategy & Operations Lead",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:07.579Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165261-vice-president-international-enterprise",
+    "company": "Toptal",
+    "title": "Vice President, International Enterprise",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:08.015Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/maia/lead-ai-engineer-remote-berlin-326051",
+    "company": "MAIA",
+    "title": "Lead AI Engineer (m/w/d) – Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:08.265Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-387706",
+    "company": "MAIA",
+    "title": "(Senior) Product Engineer – AI (m/f/d) – Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:08.718Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-371385",
+    "company": "MAIA",
+    "title": "(Senior) Software Engineer – AI (m/f/d) – Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:09.131Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-356875",
+    "company": "MAIA",
+    "title": "(Senior) AI Engineer (m/f/d) – Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:09.564Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/gp-triage/technical-lead-head-of-engineering-london-290716",
+    "company": "GP Triage",
+    "title": "Technical Lead / Head of Engineering",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-01T18:41:09.985Z"
   }
 ]
