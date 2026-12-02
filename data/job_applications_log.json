@@ -24043,5 +24043,265 @@
     "recipientEmail": "careers@arbeitnow.co.uk",
     "status": "email-failed",
     "appliedAt": "2026-12-01T18:41:09.985Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-product-engineer-client-marketing-us-remote-luxury-presence-1138379",
+    "company": "Luxury Presence",
+    "title": "Staff Product Engineer, Client Marketing - US (Remote)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@luxurypresence.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:24.836Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-public-sector-partnerships-australia-elevenlabs-1138376",
+    "company": "ElevenLabs",
+    "title": "Public Sector Partnerships - Australia",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@elevenlabs.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:25.291Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165447-software-engineer-mobile-ios-remote-eligible-in-bulgaria",
+    "company": "Smartsheet",
+    "title": "Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:25.593Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165446-security-lead-remote-slovakia",
+    "company": "EverAI",
+    "title": "Security Lead (Remote - Slovakia)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:26.084Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165445-security-lead-remote-slovenia",
+    "company": "EverAI",
+    "title": "Security Lead (Remote - Slovenia)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:26.538Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165443-security-lead-remote-romania",
+    "company": "EverAI",
+    "title": "Security Lead (Remote - Romania)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:26.988Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165442-security-lead-remote-portugal",
+    "company": "EverAI",
+    "title": "Security Lead (Remote - Portugal)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:27.423Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165441-security-lead-remote-uk",
+    "company": "EverAI",
+    "title": "Security Lead (Remote - UK)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:27.887Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165439-senior-software-engineer-databases-sre-uk-remote",
+    "company": "Grafana Labs",
+    "title": "Senior Software Engineer - Databases SRE | UK | Remote",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:28.451Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165438-senior-software-engineer-databases-sre-sweden-remote",
+    "company": "Grafana Labs",
+    "title": "Senior Software Engineer - Databases SRE | Sweden | Remote",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:28.736Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165437-senior-software-engineer-databases-sre-spain-remote",
+    "company": "Grafana Labs",
+    "title": "Senior Software Engineer - Databases SRE | Spain | Remote",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-02T15:28:31.506Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165436-senior-software-engineer-databases-sre-ireland-remote",
+    "company": "Grafana Labs",
+    "title": "Senior Software Engineer - Databases SRE | Ireland | Remote",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:32.232Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165435-senior-software-engineer-databases-sre-gemany-remote",
+    "company": "Grafana Labs",
+    "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:32.645Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165429-security-lead-remote-norway",
+    "company": "EverAI",
+    "title": "Security Lead (Remote - Norway)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:33.049Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165428-security-lead-remote-italy",
+    "company": "EverAI",
+    "title": "Security Lead (Remote - Italy)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:33.502Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165427-security-lead-remote-france",
+    "company": "EverAI",
+    "title": "Security Lead (Remote - France)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:33.783Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165426-security-lead-remote-greece",
+    "company": "EverAI",
+    "title": "Security Lead (Remote - Greece)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:34.214Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165425-security-lead-remote-lithuania",
+    "company": "EverAI",
+    "title": "Security Lead (Remote - Lithuania)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:34.647Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165424-security-lead-remote-sweden",
+    "company": "EverAI",
+    "title": "Security Lead (Remote - Sweden)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:34.933Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165423-security-lead-remote-ukraine",
+    "company": "EverAI",
+    "title": "Security Lead (Remote - Ukraine)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:35.372Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165413-senior-api-partnerships-executive-l3",
+    "company": "CoinGecko",
+    "title": "Senior API Partnerships Executive (L3)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:36.302Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/165404-director-of-product-gameplay",
+    "company": "Scopely",
+    "title": "Director of Product, Gameplay",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:36.823Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-hyperscaler-systems-integrator-partner-manager-north-america-154298",
+    "company": "ElevenLabs",
+    "title": "Hyperscaler & Systems Integrator Partner Manager (North America)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:37.222Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/promantis-gmbh/senior-sap-analytics-ai-consultant-berlin-257730",
+    "company": "promantis GmbH",
+    "title": "Senior SAP Analytics & AI Consultant (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:37.654Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/allabouthrlaw-gmbh/praktikant-human-resources-personal-remote-berlin-269210",
+    "company": "allaboutHRLaw GmbH",
+    "title": "Praktikant (m/w/d) Human Resources / Personal Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:38.136Z"
+  },
+  {
+    "url": "https://www.arbeitnow.nl/jobs/companies/sezzle/remote-principal-infrastructure-engineer-317438",
+    "company": "Sezzle",
+    "title": "Principal Infrastructure Engineer",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.nl",
+    "status": "email-failed",
+    "appliedAt": "2026-12-02T15:28:38.453Z"
   }
 ]
