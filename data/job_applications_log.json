@@ -24303,5 +24303,165 @@
     "recipientEmail": "careers@arbeitnow.nl",
     "status": "email-failed",
     "appliedAt": "2026-12-02T15:28:38.453Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-machine-learning-engineer-personalization-spotify-1138452",
+    "company": "Spotify",
+    "title": "Senior Machine Learning Engineer, Personalization",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@spotify.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-03T17:51:54.205Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-partnerships-development-representative-lyra-health-1138447",
+    "company": "Lyra Health",
+    "title": "Sr. Partnerships Development Representative",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@lyrahealth.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-03T17:51:54.626Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-proposal-pricing-analyst-remote-opportunity-vetsez-1138436",
+    "company": "VetsEZ",
+    "title": "Proposal Pricing Analyst (Remote Opportunity)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@vetsez.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-03T17:51:54.917Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-financial-operations-engineering-warner-music-group-1138421",
+    "company": "Warner Music Group",
+    "title": "Engineering Manager,  Financial Operations Engineering",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@warnermusicgroup.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-03T17:51:55.363Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-manager-of-solutions-architecture-semgrep-1138408",
+    "company": "Semgrep",
+    "title": "Manager of Solutions Architecture",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@semgrep.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-03T17:51:55.800Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/166671-product-marketing-manager-us-remote",
+    "company": "Eleos Health",
+    "title": "Product Marketing Manager - US Remote",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-03T17:51:56.235Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/166467-integrations-lead-partnerships-amer",
+    "company": "Ashby",
+    "title": "Integrations Lead, Partnerships - AMER",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-03T17:51:56.693Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/166466-senior-staff-engineer-design-systems",
+    "company": "Amplify",
+    "title": "Senior Staff Engineer, Design Systems",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-03T17:51:57.139Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/166461-performance-advisor-remote-must-live-in-us-cst",
+    "company": "AutoFi",
+    "title": "Performance Advisor - remote. Must live in US/CST",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-03T17:51:57.688Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/166456-civic-data-partnerships-lead-director",
+    "company": "CivilGrid",
+    "title": "Civic Data Partnerships Lead/Director",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-03T17:51:57.951Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/166452-product-designer-partnerships",
+    "company": "Thumbtack",
+    "title": "Product Designer, Partnerships",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-03T17:52:01.037Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/166445-chief-growth-officer",
+    "company": "AWeber",
+    "title": "Chief Growth Officer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-03T17:52:01.334Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/166438-sharecare-ai-engineer",
+    "company": "Silver.dev",
+    "title": "ShareCare - AI Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-03T17:52:01.749Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/snagzip/mitarbeiter-fur-online-redaktion-community-moderation-verwaltung-100-remote-berlin-108185",
+    "company": "SnagZip",
+    "title": "Mitarbeiter für Online-Redaktion, Community-Moderation & Verwaltung (m/w/d) – 100 % Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-03T17:52:02.261Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/customer-success-manager-fur-tech-startup-gesucht-remote-hamburg-berlin-295090",
+    "company": "ProviPanda GmbH",
+    "title": "Customer Success Manager (m/w/d) für Tech StartUp gesucht - Remote/Hamburg",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-03T17:52:02.697Z"
+  },
+  {
+    "url": "https://www.arbeitnow.fr/jobs/companies/adikteev/remote-staff-site-reliability-engineer-paris-421510",
+    "company": "Adikteev",
+    "title": "Staff Site Reliability Engineer",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.fr",
+    "status": "email-failed",
+    "appliedAt": "2026-12-03T17:52:02.985Z"
   }
 ]
