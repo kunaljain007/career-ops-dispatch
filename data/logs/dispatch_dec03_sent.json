@@ -1,0 +1,122 @@
+[
+  {
+    "to": "alain_wertheimer@chanel.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-03T21:55:06.776309",
+    "status": "SENT"
+  },
+  {
+    "to": "akshaykumar@hcl.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-03T22:18:51.138551",
+    "status": "SENT"
+  },
+  {
+    "to": "akio@homefurnishings.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-03T22:44:02.160279",
+    "status": "SENT"
+  },
+  {
+    "to": "ravi@currygram.in",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2026-12-03T23:06:37.625026",
+    "status": "SENT"
+  },
+  {
+    "to": "akhil.somani@motilaloswal.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-03T23:29:45.885823",
+    "status": "SENT"
+  },
+  {
+    "to": "nakamura.shig@ajinomoto.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2026-12-03T23:53:36.848424",
+    "status": "SENT"
+  },
+  {
+    "to": "akshay@leverageedu.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-04T00:18:20.287010",
+    "status": "SENT"
+  },
+  {
+    "to": "aksah.sah@gov.in",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-04T00:40:56.250072",
+    "status": "SENT"
+  },
+  {
+    "to": "marksmucker@jmsmucker.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2026-12-04T01:05:51.835327",
+    "status": "SENT"
+  },
+  {
+    "to": "alakh.sharma@gmail.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-04T01:29:49.626687",
+    "status": "SENT"
+  },
+  {
+    "to": "perfetti.egidio@perfettivanmelle.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2026-12-04T01:53:39.713625",
+    "status": "SENT"
+  },
+  {
+    "to": "alam.irsad@gov.in",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-04T02:17:53.444733",
+    "status": "SENT"
+  },
+  {
+    "to": "albert.mathieu@nomadfoods.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-04T02:40:52.618312",
+    "status": "SENT"
+  },
+  {
+    "to": "alain_bouchard@conviniencestores.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-04T03:04:13.906740",
+    "status": "SENT"
+  },
+  {
+    "to": "alastair-ross@nationalrail.co.uk",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-04T03:29:06.229716",
+    "status": "SENT"
+  }
+]
