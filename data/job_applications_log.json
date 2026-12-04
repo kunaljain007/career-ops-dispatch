@@ -24463,5 +24463,125 @@
     "recipientEmail": "careers@arbeitnow.fr",
     "status": "email-failed",
     "appliedAt": "2026-12-03T17:52:02.985Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138496",
+    "company": "Grafana Labs",
+    "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@grafanalabs.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-04T09:30:03.428Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-transformation-and-change-management-consultant-crosslake-technologies-1138487",
+    "company": "Crosslake Technologies",
+    "title": "Transformation and Change Management Consultant",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@crosslaketechnologies.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-04T09:30:03.850Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-vice-president-client-success-implementation-peoplegrove-1138478",
+    "company": "PeopleGrove",
+    "title": "Senior Vice President, Client Success & Implementation",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@peoplegrove.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-04T09:30:04.138Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-france-clickhouse-1138468",
+    "company": "ClickHouse",
+    "title": "Commercial Solutions Architect - France",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@clickhouse.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-04T09:30:04.501Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/166983-security-lead-remote-portugal-2",
+    "company": "EverAI",
+    "title": "Security Lead (Remote - Portugal)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-04T09:30:04.874Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/166941-principal-benefits-consultant-west-region",
+    "company": "Bennie",
+    "title": "Principal Benefits Consultant - West Region",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-04T09:30:05.303Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/166940-senior-technical-program-manager-partner-ecosystem",
+    "company": "Socure",
+    "title": "Senior Technical Program Manager, Partner Ecosystem",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-04T09:30:05.742Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/166935-director-of-engineering-compute",
+    "company": "Temporal Technologies",
+    "title": "Director of Engineering, Compute",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-04T09:30:06.143Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/166934-senior-sales-enablement-manager-corporate-internal-audit",
+    "company": "Fieldguide",
+    "title": "Senior Sales Enablement Manager, Corporate Internal Audit",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-04T09:30:06.585Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/166930-senior-staff-engineer-open-source-server",
+    "company": "Temporal Technologies",
+    "title": "Senior Staff Engineer, Open Source Server",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-04T09:30:06.827Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/yunicorn/performance-marketing-manager-prop-trading-e-commerce-remote-hamburg-396419",
+    "company": "Yunicorn",
+    "title": "Performance Marketing Manager (m/w/d) – Prop Trading & E-Commerce | Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-04T09:30:09.304Z"
+  },
+  {
+    "url": "https://www.arbeitnow.nl/jobs/companies/vio/remote-quality-platform-lead-439167",
+    "company": "Vio",
+    "title": "Quality Platform Lead",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.nl",
+    "status": "email-failed",
+    "appliedAt": "2026-12-04T09:30:09.579Z"
   }
 ]
