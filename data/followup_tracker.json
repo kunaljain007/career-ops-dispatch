@@ -10115,8 +10115,8 @@
     "status": "sent"
   },
   "licht.kris@reckitt.com": {
-    "last_sent": "2026-09-07T03:53:13.698720",
-    "seq": 1,
+    "last_sent": "2026-12-04T11:47:59.782038",
+    "seq": 2,
     "status": "sent"
   },
   "williamnewlands@cbrands.com": {
@@ -10190,8 +10190,8 @@
     "status": "sent"
   },
   "ir@tyson.com": {
-    "last_sent": "2026-09-07T03:57:14.129001",
-    "seq": 1,
+    "last_sent": "2026-12-04T15:42:59.221615",
+    "seq": 2,
     "status": "sent"
   },
   "o.mogi@kikkoman.co.jp": {
@@ -85881,6 +85881,71 @@
   },
   "alastair-ross@nationalrail.co.uk": {
     "last_sent": "2026-12-04T03:29:06.230034",
+    "seq": 1,
+    "status": "sent"
+  },
+  "aldrin.afonso@alfuttaim.com": {
+    "last_sent": "2026-12-04T11:24:41.227157",
+    "seq": 1,
+    "status": "sent"
+  },
+  "albertc@chemicals.com": {
+    "last_sent": "2026-12-04T12:11:47.024324",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alerner@realestate.com": {
+    "last_sent": "2026-12-04T12:34:41.435768",
+    "seq": 1,
+    "status": "sent"
+  },
+  "albert@refinerychemicals.com": {
+    "last_sent": "2026-12-04T12:58:19.543334",
+    "seq": 1,
+    "status": "sent"
+  },
+  "aleksandra@splendidspoon.com": {
+    "last_sent": "2026-12-04T13:21:03.679957",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alexander.umpelev@lonza.com": {
+    "last_sent": "2026-12-04T13:44:09.068694",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alberto@investments.com": {
+    "last_sent": "2026-12-04T14:07:14.084890",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alexander.ramlie@mining.com": {
+    "last_sent": "2026-12-04T14:31:35.948655",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alberto@weddingdresses.com": {
+    "last_sent": "2026-12-04T14:56:16.298926",
+    "seq": 1,
+    "status": "sent"
+  },
+  "aleszavoral@ecommerce.com": {
+    "last_sent": "2026-12-04T15:21:10.999762",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alechner@lindt.combarry": {
+    "last_sent": "2026-12-04T16:05:46.909493",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alessandroaama@fab.mil.br": {
+    "last_sent": "2026-12-04T16:29:50.223675",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alexander.devreede@ns.nl": {
+    "last_sent": "2026-12-04T16:53:22.714713",
     "seq": 1,
     "status": "sent"
   }
