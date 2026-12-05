@@ -10260,8 +10260,8 @@
     "status": "sent"
   },
   "info@dhi.bt": {
-    "last_sent": "2026-09-07T04:01:57.060093",
-    "seq": 1,
+    "last_sent": "2026-12-05T04:47:57.253260",
+    "seq": 2,
     "status": "sent"
   },
   "john_james@vanguard.com": {
@@ -10330,8 +10330,8 @@
     "status": "sent"
   },
   "info@olympicbd.com": {
-    "last_sent": "2026-09-07T04:05:28.975108",
-    "seq": 1,
+    "last_sent": "2026-12-05T08:18:00.323237",
+    "seq": 2,
     "status": "sent"
   },
   "bfoley@mccormick.com": {
@@ -10340,8 +10340,8 @@
     "status": "sent"
   },
   "investorrelations@estee.com": {
-    "last_sent": "2026-09-07T04:05:52.591713",
-    "seq": 1,
+    "last_sent": "2026-12-05T09:29:59.060602",
+    "seq": 2,
     "status": "sent"
   },
   "imre@abc.xyz": {
@@ -10355,8 +10355,8 @@
     "status": "sent"
   },
   "fabio@pilgrims.com": {
-    "last_sent": "2026-09-07T04:06:52.916072",
-    "seq": 1,
+    "last_sent": "2026-12-05T08:41:17.384443",
+    "seq": 2,
     "status": "sent"
   },
   "jon_moeller@pg.com": {
@@ -85946,6 +85946,61 @@
   },
   "alexander.devreede@ns.nl": {
     "last_sent": "2026-12-04T16:53:22.714713",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alexander_mamut@investments.com": {
+    "last_sent": "2026-12-05T03:58:44.103790",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alexanderp@real.com": {
+    "last_sent": "2026-12-05T04:23:28.859899",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alexb@emersoncollective.com": {
+    "last_sent": "2026-12-05T05:11:13.173845",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alexb@miningcommodities.com": {
+    "last_sent": "2026-12-05T05:33:51.718975",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alexisl@cloudcomputing.com": {
+    "last_sent": "2026-12-05T05:56:58.116609",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alexeyev@retail.com": {
+    "last_sent": "2026-12-05T06:19:35.173442",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alexandersavelyev@banking.com": {
+    "last_sent": "2026-12-05T06:42:32.356182",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alexanderd@defenseaviation.com": {
+    "last_sent": "2026-12-05T07:07:14.318039",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alexbeard@miningcommodities.com": {
+    "last_sent": "2026-12-05T07:29:51.108029",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alexandre.ziegler@safrangroup.com": {
+    "last_sent": "2026-12-05T07:53:55.149662",
+    "seq": 1,
+    "status": "sent"
+  },
+  "alfredo_helu@bankinginvestments.com": {
+    "last_sent": "2026-12-05T09:05:36.353722",
     "seq": 1,
     "status": "sent"
   }

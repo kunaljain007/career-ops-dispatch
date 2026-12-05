@@ -1,0 +1,122 @@
+[
+  {
+    "to": "alexander_mamut@investments.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-05T03:58:44.103526",
+    "status": "SENT"
+  },
+  {
+    "to": "alexanderp@real.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-05T04:23:28.859402",
+    "status": "SENT"
+  },
+  {
+    "to": "info@dhi.bt",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2026-12-05T04:47:57.252836",
+    "status": "SENT"
+  },
+  {
+    "to": "alexb@emersoncollective.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-05T05:11:13.173401",
+    "status": "SENT"
+  },
+  {
+    "to": "alexb@miningcommodities.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-05T05:33:51.718488",
+    "status": "SENT"
+  },
+  {
+    "to": "alexisl@cloudcomputing.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-05T05:56:58.116158",
+    "status": "SENT"
+  },
+  {
+    "to": "alexeyev@retail.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-05T06:19:35.172986",
+    "status": "SENT"
+  },
+  {
+    "to": "alexandersavelyev@banking.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-05T06:42:32.355655",
+    "status": "SENT"
+  },
+  {
+    "to": "alexanderd@defenseaviation.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-05T07:07:14.317507",
+    "status": "SENT"
+  },
+  {
+    "to": "alexbeard@miningcommodities.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-05T07:29:51.107550",
+    "status": "SENT"
+  },
+  {
+    "to": "alexandre.ziegler@safrangroup.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-05T07:53:55.149136",
+    "status": "SENT"
+  },
+  {
+    "to": "info@olympicbd.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2026-12-05T08:18:00.321846",
+    "status": "SENT"
+  },
+  {
+    "to": "fabio@pilgrims.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2026-12-05T08:41:17.383982",
+    "status": "SENT"
+  },
+  {
+    "to": "alfredo_helu@bankinginvestments.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-05T09:05:36.353169",
+    "status": "SENT"
+  },
+  {
+    "to": "investorrelations@estee.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2026-12-05T09:29:59.060118",
+    "status": "SENT"
+  }
+]
