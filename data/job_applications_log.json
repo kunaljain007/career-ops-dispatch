@@ -24803,5 +24803,115 @@
     "recipientEmail": "careers@arbeitnow.com",
     "status": "email-failed",
     "appliedAt": "2026-12-05T01:34:01.190Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559",
+    "company": "Docker",
+    "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@docker.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T10:14:22.524Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-gestionnaire-de-comptes-techniques-principale-approvisionnement-voyage-senior-technical-account-manager-travel-supply-hopper-1138552",
+    "company": "Hopper",
+    "title": "Gestionnaire de comptes techniques principal(e) - Approvisionnement voyage// Senior Technical Account Manager - Travel Supply",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@hopper.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T10:14:23.083Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+    "company": "Healthie",
+    "title": "Staff Engineer, Mobile",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@healthie.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T10:14:23.448Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-reddit-perspectives-reddit-1138548",
+    "company": "Reddit",
+    "title": "Engineering Manager, Reddit Perspectives",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@reddit.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T10:14:23.958Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-analyst-sales-strategy-operations-rubrikx-rubrik-job-board-1138544",
+    "company": "Rubrik Job Board",
+    "title": "Senior Analyst, Sales Strategy & Operations - RubrikX",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@rubrikjobboard.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T10:14:24.455Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-executive-mwd-100-remote-de-saas-iot-proptech-leipzig-342757",
+    "company": "ANGEHEUERT GmbH",
+    "title": "📈 Senior Sales Executive (m|w|d) 100 % Remote DE ⚡ SaaS, IoT & PropTech",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T10:14:24.935Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-sales-executive-mwd-100-remote-de-saas-iot-proptech-hamburg-331674",
+    "company": "ANGEHEUERT GmbH",
+    "title": "📈 Senior Sales Executive (m|w|d) 100 % Remote DE ⚡ SaaS, IoT & PropTech",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T10:14:25.401Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/senior-new-business-manager-mwdsaas-iot-100-remote-deutschland-dusseldorf-279780",
+    "company": "ANGEHEUERT GmbH",
+    "title": "🎯 Senior New Business Manager (m|w|d)⚡SaaS & IoT |  100 % Remote Deutschland",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T10:14:25.923Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-senior-solutions-architect-66434",
+    "company": "gitlab",
+    "title": "Senior Solutions Architect",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T10:14:26.573Z"
+  },
+  {
+    "url": "https://www.arbeitnow.nl/jobs/companies/pairedrecruiting/senior-marketing-manager-seo-geo-social-for-a-dtc-brand-us-based-remote-netherlands-220470",
+    "company": "Pairedrecruiting",
+    "title": "Senior Marketing Manager (SEO, GEO & Social) for a DTC brand (US-Based/Remote)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.nl",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T10:14:26.898Z"
+  },
+  {
+    "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-senior-solutions-architect-nl-474938",
+    "company": "gitlab",
+    "title": "Senior Solutions Architect - NL",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.nl",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-05T10:14:30.784Z"
   }
 ]
