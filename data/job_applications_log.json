@@ -24913,5 +24913,95 @@
     "recipientEmail": "careers@arbeitnow.nl",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-12-05T10:14:30.784Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574",
+    "company": "Nagarro",
+    "title": "Senior Staff Engineer",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@nagarro.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T19:05:58.409Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-hr-business-partner-lyra-health-1138572",
+    "company": "Lyra Health",
+    "title": "Senior HR Business Partner",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@lyrahealth.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T19:05:58.924Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-product-designer-remote-termgrid-1138569",
+    "company": "TermGrid",
+    "title": "Product Designer - Remote",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@termgrid.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T19:05:59.285Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-client-executive-healthcare-saas-sales-us-ne-region-de-md-pa-experian-1138566",
+    "company": "Experian",
+    "title": "Client Executive, Healthcare SaaS Sales (US NE Region - DE, MD, PA)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@experian.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T19:05:59.735Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167554-ai-ml-engineer-freelancer",
+    "company": "Lingaro",
+    "title": "AI/ML Engineer - freelancer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T19:06:00.287Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167549-full-stack-ai-engineer-2",
+    "company": "Enumerate",
+    "title": "Full Stack AI Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T19:06:00.774Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167529-head-of-partnerships",
+    "company": "Amplemarket",
+    "title": "Head of Partnerships",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T19:06:01.300Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167525-principal-product-manager-assisted-living-memory-care",
+    "company": "Inspiren",
+    "title": "Principal Product Manager, Assisted Living & Memory Care",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T19:06:01.793Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167508-customer-solutions-architect",
+    "company": "KlearNow.AI",
+    "title": "Customer Solutions Architect",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T19:06:02.411Z"
   }
 ]
