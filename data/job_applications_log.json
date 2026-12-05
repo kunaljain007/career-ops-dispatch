@@ -24753,5 +24753,55 @@
     "recipientEmail": "careers@arbeitnow.com",
     "status": "email-failed",
     "appliedAt": "2026-12-04T18:44:52.061Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-master-class-business-consultant-life-sciences-consulting-veeva-systems-1138534",
+    "company": "Veeva Systems",
+    "title": "Master Class - Business Consultant - Life Sciences Consulting",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@veevasystems.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T01:33:59.754Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/performance-marketing-agentur-firststars-gmbh/senior-google-ads-manager-100-remote-berlin-451850",
+    "company": "Performance Marketing Agentur firststars GmbH",
+    "title": "Senior Google Ads Manager (m/w/d) – 100 % Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T01:34:00.152Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/performance-marketing-agentur-firststars-gmbh/senior-paid-social-manager-meta-ads-100-remote-berlin-159988",
+    "company": "Performance Marketing Agentur firststars GmbH",
+    "title": "Senior Paid Social Manager (m/w/d) – Meta Ads | 100 % Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T01:34:00.391Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/softgames/senior-game-designer-systems-economy-fully-remote-berlin-62579",
+    "company": "SOFTGAMES",
+    "title": "Senior Game Designer - Systems & Economy - Fully Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T01:34:00.786Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/evolve-digital-gmbh/senior-e-commerce-manager-cro-funnel-marketing-manager-remote-11415",
+    "company": "Evolve Digital GmbH",
+    "title": "Senior E-Commerce Manager CRO & Funnel Marketing Manager (m/w/d) · Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-05T01:34:01.190Z"
   }
 ]
