@@ -25003,5 +25003,35 @@
     "recipientEmail": "careers@jobicy.com",
     "status": "email-failed",
     "appliedAt": "2026-12-05T19:06:02.411Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-internal-events-manager-bpm-1138583",
+    "company": "BPM",
+    "title": "Internal Events Manager",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@bpm.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T01:29:40.930Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167589-staff-applied-ai-researcher-agentic-search-2",
+    "company": "Nebius",
+    "title": "Staff Applied AI Researcher (Agentic Search)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T01:29:41.428Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-partner-manager-channels-central-emea-453665",
+    "company": "Datadog",
+    "title": "Senior Partner Manager - Channels (Central EMEA)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T01:29:41.742Z"
   }
 ]
