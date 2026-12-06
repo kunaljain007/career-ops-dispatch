@@ -1,0 +1,122 @@
+[
+  {
+    "to": "ali@carpet.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-06T03:36:29.451425",
+    "status": "SENT"
+  },
+  {
+    "to": "amadrid@presidencia.gob.hn",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-06T04:00:08.397447",
+    "status": "SENT"
+  },
+  {
+    "to": "alumnirelations@fitnyc.edu",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-06T04:24:10.709115",
+    "status": "SENT"
+  },
+  {
+    "to": "ali.mahmood@al-majid.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-06T04:48:13.538335",
+    "status": "SENT"
+  },
+  {
+    "to": "ali_erdemoglu@carpet.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-06T05:11:24.000755",
+    "status": "SENT"
+  },
+  {
+    "to": "alpanad@investments.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-06T05:36:43.209283",
+    "status": "SENT"
+  },
+  {
+    "to": "ali@kae-capital.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-06T05:59:35.403068",
+    "status": "SENT"
+  },
+  {
+    "to": "almirante@armada.cl",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-06T06:23:45.807642",
+    "status": "SENT"
+  },
+  {
+    "to": "quality@strides.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2026-12-06T06:48:15.220847",
+    "status": "SENT"
+  },
+  {
+    "to": "allen.taylor@endeavor.org",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-06T07:12:32.677333",
+    "status": "SENT"
+  },
+  {
+    "to": "alok.somwanshi@four-s.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-06T07:35:06.263561",
+    "status": "SENT"
+  },
+  {
+    "to": "alok.yadav@alokozay.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-06T07:58:31.677264",
+    "status": "SENT"
+  },
+  {
+    "to": "altrad@x.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-06T08:21:18.432133",
+    "status": "SENT"
+  },
+  {
+    "to": "aman.jain@irfc.co.in",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-06T08:43:50.455972",
+    "status": "SENT"
+  },
+  {
+    "to": "alka.sharma90@gov.in",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-06T09:06:00.195319",
+    "status": "SENT"
+  }
+]
