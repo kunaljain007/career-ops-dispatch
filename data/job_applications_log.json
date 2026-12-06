@@ -25033,5 +25033,225 @@
     "recipientEmail": "careers@arbeitnow.com",
     "status": "email-failed",
     "appliedAt": "2026-12-06T01:29:41.742Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-security-lead-remote-europe-everai-1138606",
+    "company": "EverAI",
+    "title": "Security Lead (Remote - Europe)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@everai.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:14.247Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-head-of-solutions-architecture-apj-clickhouse-1138605",
+    "company": "ClickHouse",
+    "title": "Head of Solutions Architecture - APJ",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@clickhouse.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:14.821Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599",
+    "company": "ClickHouse",
+    "title": "Principal Product Manager - ClickStack",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@clickhouse.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:15.238Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-solutions-architect-gitlab-1138592",
+    "company": "GitLab",
+    "title": "Senior Solutions Architect",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@gitlab.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:15.745Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167680-practice-partner-registered-nurse",
+    "company": "Florence Health",
+    "title": "Practice Partner (Registered Nurse)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:16.274Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167668-senior-learning-solutions-partner-2",
+    "company": "Skillsoft",
+    "title": "Senior Learning Solutions Partner",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:16.771Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167666-hedis-quality-programs-principal",
+    "company": "Waymark",
+    "title": "HEDIS Quality Programs, Principal",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:17.300Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167662-director-of-operations-california",
+    "company": "Waymark",
+    "title": "Director of Operations - California",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:17.811Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167661-full-time-remote-math-teacher",
+    "company": "Think Academy US",
+    "title": "Full-Time Remote Math Teacher",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:18.387Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167648-1-on-1-middle-school-math-tutor-remote-in-us-part-time",
+    "company": "Think Academy US",
+    "title": "1-on-1 Middle School Math Tutor (Remote in US, Part-Time)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:18.705Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167647-senior-software-engineer-javascript-ad-tech-experience-required-remote-us-only",
+    "company": "Freestar",
+    "title": "Senior Software Engineer - Javascript- AD TECH EXPERIENCE REQUIRED (Remote- US only)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-06T09:55:22.156Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167643-1-on-1-math-tutor-for-grades-1-4-us-remote-part-time",
+    "company": "Think Academy US",
+    "title": "1-on-1 Math Tutor for Grades 1-4 (US Remote, Part-Time)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:22.539Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167638-1-on-1-math-competition-tutor-remote-in-us-part-time",
+    "company": "Think Academy US",
+    "title": "1 on 1 Math Competition Tutor (Remote in US, Part-Time)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:23.017Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167632-1-on-1-high-school-math-tutor-remote-in-us-part-time",
+    "company": "Think Academy US",
+    "title": "1 on 1 High School Math Tutor (Remote in US, Part-Time)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:23.496Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167629-client-partner-real-world-evidence-2",
+    "company": "Datavant",
+    "title": "Client Partner, Real-World Evidence",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:24.029Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167628-technical-sourcer-data-science-machine-learning",
+    "company": "Plaid",
+    "title": "Technical Sourcer - Data Science/Machine Learning",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:24.370Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-176729",
+    "company": "Digistore24",
+    "title": "Client Success Manager - 100% Remote (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:24.865Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/uk-nominee-director-remote-compliance-support-role-chalkhouse-green-390882",
+    "company": "Emplyfy",
+    "title": "UK Nominee Director (Remote, Compliance Support Role)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:25.348Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/uk-nominee-director-part-time-remote-chalkhouse-green-220173",
+    "company": "Emplyfy",
+    "title": "UK Nominee Director (Part-Time, Remote)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:25.661Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/flexible-remote-opportunity-uk-nominee-director-chalkhouse-green-63442",
+    "company": "Emplyfy",
+    "title": "Flexible Remote Opportunity: UK Nominee Director",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:26.172Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-uk-nominee-director-easy-part-time-opportunity-chalkhouse-green-236974",
+    "company": "Emplyfy",
+    "title": "Remote UK Nominee Director | Easy Part-Time Opportunity",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:26.667Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/emplyfy/remote-non-operational-nominee-director-chalkhouse-green-212767",
+    "company": "Emplyfy",
+    "title": "Remote Non-Operational Nominee Director",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T09:55:27.184Z"
   }
 ]
