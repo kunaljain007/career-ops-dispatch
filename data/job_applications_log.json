@@ -25253,5 +25253,155 @@
     "recipientEmail": "careers@arbeitnow.co.uk",
     "status": "email-failed",
     "appliedAt": "2026-12-06T09:55:27.184Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-director-strategy-operations-urrly-1138628",
+    "company": "Urrly",
+    "title": "Director, Strategy & Operations",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@urrly.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T18:33:06.530Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+    "company": "Assignar",
+    "title": "Forward Deployed Engineer (Brisbane)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@assignar.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T18:33:07.129Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+    "company": "Miratech",
+    "title": "Site Reliability Engineer (AWS & GCP)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@miratech.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T18:33:07.595Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167782-solutions-architect-6",
+    "company": "SolarWinds",
+    "title": "Solutions Architect",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T18:33:08.169Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167781-site-reliability-engineer-forward-deployed",
+    "company": "Teleport",
+    "title": "Site Reliability Engineer (Forward Deployed)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T18:33:08.740Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167774-partner-executive",
+    "company": "Rithum",
+    "title": "Partner Executive",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T18:33:09.422Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167765-forward-deployed-engineer-18",
+    "company": "FieldAI",
+    "title": "Forward Deployed Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T18:33:10.006Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167753-speech-language-pathologist-100-remote",
+    "company": "Expressable",
+    "title": "Speech-Language Pathologist (100% Remote)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T18:33:10.586Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167751-senior-machine-learning-engineer-4",
+    "company": "Cresta",
+    "title": "Senior Machine Learning Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T18:33:11.243Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167733-sales-director-site-partnerships",
+    "company": "Inato",
+    "title": "Sales Director - Site Partnerships",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T18:33:11.650Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167720-chief-of-staff-office-of-the-cto-mexico",
+    "company": "JumpCloud",
+    "title": "Chief of Staff, Office of the CTO - Mexico",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-06T18:33:16.218Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/timco/ai-engineer-full-stack-developer-berlin-423233",
+    "company": "Tim&Co",
+    "title": "AI Engineer / Full-Stack Developer (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T18:33:16.623Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/time-to-hire/freelance-technical-product-owner-enterprise-ai-aws-cloud-remote-berlin-302799",
+    "company": "Time to hire",
+    "title": "Freelance Technical Product Owner – Enterprise AI & AWS Cloud (m/w/d) | Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T18:33:17.160Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/vertigis-group/remote-principal-test-engineer-cambridge-399523",
+    "company": "VertiGIS Group",
+    "title": "Principal Test Engineer",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T18:33:17.761Z"
+  },
+  {
+    "url": "https://www.arbeitnow.fr/jobs/companies/eva-travel/directrice-ou-directeur-general-et-creations-mode-international-bordeaux-251704",
+    "company": "Eva Travel",
+    "title": "Directrice ou directeur général · ET Créations (mode, international)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.fr",
+    "status": "email-failed",
+    "appliedAt": "2026-12-06T18:33:18.315Z"
   }
 ]
