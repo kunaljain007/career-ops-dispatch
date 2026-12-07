@@ -25583,5 +25583,165 @@
     "recipientEmail": "careers@arbeitnow.co.uk",
     "status": "email-failed",
     "appliedAt": "2026-12-07T09:41:31.391Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-full-cycle-marketing-recruiter-agency-remote-properexpression-1138663",
+    "company": "ProperExpression",
+    "title": "Full-Cycle Marketing Recruiter (Agency | Remote)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@properexpression.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T23:36:56.894Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167949-trust-global-partnership-manager-uk",
+    "company": "Concentric",
+    "title": "Trust Global Partnership Manager, UK",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T23:36:57.333Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167942-engineering-manager-frontend-uk",
+    "company": "Pigment",
+    "title": "Engineering Manager - Frontend (UK)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "jobs@gopigment.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T23:36:57.652Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167938-senior-ai-ml-engineer-2",
+    "company": "Orion Innovation",
+    "title": "Senior AI/ML Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T23:36:58.114Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167937-behavioral-threat-assessment-manager-emea-dublin-remote",
+    "company": "Concentric",
+    "title": "Behavioral Threat Assessment Manager, EMEA (Dublin) Remote",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T23:36:58.605Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167936-machine-learning-engineer-4-2",
+    "company": "Twilio",
+    "title": "Machine Learning Engineer 4",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T23:36:59.059Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167935-senior-engineering-manager-dc-buying",
+    "company": "Afresh",
+    "title": "Senior Engineering Manager, DC Buying",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T23:36:59.512Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167933-machine-learning-engineer-2-2",
+    "company": "Twilio",
+    "title": "Machine Learning Engineer 2",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T23:36:59.969Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167922-commercial-director",
+    "company": "KoBold Metals Zambia",
+    "title": "Commercial Director",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T23:37:00.513Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167918-summer-2027-marketing-intern",
+    "company": "Amplify",
+    "title": "Summer 2027: Marketing Intern",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T23:37:00.822Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167913-summer-2027-it-services-intern",
+    "company": "Amplify",
+    "title": "Summer 2027: IT Services Intern",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-07T23:37:05.726Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/freelancer-als-kundenberater-eu-non-eu-gesucht-100-remote-hamburg-491312",
+    "company": "hey contact heroes GmbH",
+    "title": "Freelancer als Kundenberater (m/w/d) EU & NON EU gesucht - 100 % Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T23:37:06.012Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/polara/founding-engineer-at-ai-legal-tech-berlin-327121",
+    "company": "Polara",
+    "title": "Founding Engineer @ AI Legal Tech (m/f/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T23:37:06.398Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+    "company": "Millibar Technologies",
+    "title": "AI & Digital Operations Intern (f/m/d) - voluntary internship, up to 3 months",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T23:37:06.821Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/meetyoo-conferencing-gmbh/werkstudent-online-events-support-remote-berlin-104100",
+    "company": "meetyoo conferencing GmbH",
+    "title": "Werkstudent Online Events & Support - remote (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T23:37:07.296Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/social-media-intern-voluntary-internship-up-to-3-months-berlin-268790",
+    "company": "Millibar Technologies",
+    "title": "Social Media Intern (f/m/d) - voluntary internship, up to 3 months",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T23:37:07.600Z"
   }
 ]
