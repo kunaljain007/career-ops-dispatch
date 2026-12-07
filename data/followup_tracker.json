@@ -10120,8 +10120,8 @@
     "status": "sent"
   },
   "williamnewlands@cbrands.com": {
-    "last_sent": "2026-09-07T03:53:34.560362",
-    "seq": 1,
+    "last_sent": "2026-12-07T07:50:01.600082",
+    "seq": 2,
     "status": "sent"
   },
   "hs@unilever.com": {
@@ -10215,8 +10215,8 @@
     "status": "sent"
   },
   "e.scanlon@kerry.com": {
-    "last_sent": "2026-09-07T03:58:18.691989",
-    "seq": 1,
+    "last_sent": "2026-12-07T05:05:38.956579",
+    "seq": 2,
     "status": "sent"
   },
   "customercare@mothersrecipe.com": {
@@ -10230,8 +10230,8 @@
     "status": "sent"
   },
   "jm@pg.com": {
-    "last_sent": "2026-09-07T04:00:11.063012",
-    "seq": 1,
+    "last_sent": "2026-12-07T08:37:10.719597",
+    "seq": 2,
     "status": "sent"
   },
   "nakamura.shig@ajinomoto.com": {
@@ -10285,8 +10285,8 @@
     "status": "sent"
   },
   "j.aarup-andersen@carlsberggroup.com": {
-    "last_sent": "2026-09-07T04:03:12.462011",
-    "seq": 1,
+    "last_sent": "2026-12-07T04:17:52.790501",
+    "seq": 2,
     "status": "sent"
   },
   "suresh.ramachandran@groupmeeran.com": {
@@ -10360,8 +10360,8 @@
     "status": "sent"
   },
   "jon_moeller@pg.com": {
-    "last_sent": "2026-09-07T04:07:04.974042",
-    "seq": 1,
+    "last_sent": "2026-12-07T05:52:28.549875",
+    "seq": 2,
     "status": "sent"
   },
   "m.buck@thehersheycompany.com": {
@@ -86071,6 +86071,56 @@
   },
   "alka.sharma90@gov.in": {
     "last_sent": "2026-12-06T09:06:00.195841",
+    "seq": 1,
+    "status": "sent"
+  },
+  "amc@mdn.dz": {
+    "last_sent": "2026-12-07T03:54:58.169736",
+    "seq": 1,
+    "status": "sent"
+  },
+  "amkryukov@gmail.com": {
+    "last_sent": "2026-12-07T04:42:51.365246",
+    "seq": 1,
+    "status": "sent"
+  },
+  "amrlibis@almullagroup.com": {
+    "last_sent": "2026-12-07T05:29:06.361992",
+    "seq": 1,
+    "status": "sent"
+  },
+  "amb.india@gov.sr": {
+    "last_sent": "2026-12-07T06:15:53.772548",
+    "seq": 1,
+    "status": "sent"
+  },
+  "amit.bhaiya@edelweissfin.com": {
+    "last_sent": "2026-12-07T06:39:20.160731",
+    "seq": 1,
+    "status": "sent"
+  },
+  "amb.copenhagen@mea.gov.in": {
+    "last_sent": "2026-12-07T07:02:54.053200",
+    "seq": 1,
+    "status": "sent"
+  },
+  "amillington@thebhlgroup.com": {
+    "last_sent": "2026-12-07T07:26:56.806235",
+    "seq": 1,
+    "status": "sent"
+  },
+  "amjad@aisoftware.com": {
+    "last_sent": "2026-12-07T08:13:20.093356",
+    "seq": 1,
+    "status": "sent"
+  },
+  "amit.bhasin@marico.com": {
+    "last_sent": "2026-12-07T08:59:55.300846",
+    "seq": 1,
+    "status": "sent"
+  },
+  "amenttt@abbottscustard.com": {
+    "last_sent": "2026-12-07T09:24:07.442918",
     "seq": 1,
     "status": "sent"
   }

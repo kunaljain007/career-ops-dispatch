@@ -1,0 +1,122 @@
+[
+  {
+    "to": "amc@mdn.dz",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-07T03:54:58.169470",
+    "status": "SENT"
+  },
+  {
+    "to": "j.aarup-andersen@carlsberggroup.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2026-12-07T04:17:52.790086",
+    "status": "SENT"
+  },
+  {
+    "to": "amkryukov@gmail.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-07T04:42:51.364399",
+    "status": "SENT"
+  },
+  {
+    "to": "e.scanlon@kerry.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2026-12-07T05:05:38.956169",
+    "status": "SENT"
+  },
+  {
+    "to": "amrlibis@almullagroup.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-07T05:29:06.361567",
+    "status": "SENT"
+  },
+  {
+    "to": "jon_moeller@pg.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2026-12-07T05:52:28.549468",
+    "status": "SENT"
+  },
+  {
+    "to": "amb.india@gov.sr",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-07T06:15:53.772066",
+    "status": "SENT"
+  },
+  {
+    "to": "amit.bhaiya@edelweissfin.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-07T06:39:20.160261",
+    "status": "SENT"
+  },
+  {
+    "to": "amb.copenhagen@mea.gov.in",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-07T07:02:54.052648",
+    "status": "SENT"
+  },
+  {
+    "to": "amillington@thebhlgroup.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-07T07:26:56.805727",
+    "status": "SENT"
+  },
+  {
+    "to": "williamnewlands@cbrands.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2026-12-07T07:50:01.599502",
+    "status": "SENT"
+  },
+  {
+    "to": "amjad@aisoftware.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-07T08:13:20.092845",
+    "status": "SENT"
+  },
+  {
+    "to": "jm@pg.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2026-12-07T08:37:10.719034",
+    "status": "SENT"
+  },
+  {
+    "to": "amit.bhasin@marico.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-07T08:59:55.300345",
+    "status": "SENT"
+  },
+  {
+    "to": "amenttt@abbottscustard.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-07T09:24:07.442359",
+    "status": "SENT"
+  }
+]
