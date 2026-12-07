@@ -25443,5 +25443,145 @@
     "recipientEmail": "careers@arbeitnow.co.uk",
     "status": "email-failed",
     "appliedAt": "2026-12-07T00:58:37.773Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-onchain-compliance-emea-trm-labs-1138647",
+    "company": "TRM Labs",
+    "title": "Solutions Architect, Onchain Compliance - EMEA",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@trmlabs.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T09:41:24.724Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-country-manager-brazil-clickhouse-1138645",
+    "company": "ClickHouse",
+    "title": "Country Manager, Brazil",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@clickhouse.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T09:41:25.181Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-regional-vice-president-spanish-speaking-latin-america-clickhouse-1138644",
+    "company": "ClickHouse",
+    "title": "Regional Vice President, Spanish-Speaking Latin America",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@clickhouse.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T09:41:25.503Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-infrastructure-platforms-intermediate-to-staff-gitlab-1138641",
+    "company": "GitLab",
+    "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@gitlab.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T09:41:25.926Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-germany-remote-grafana-labs-1138639",
+    "company": "Grafana Labs",
+    "title": "Staff AI Engineer - Grafana AI/ML | Germany | Remote",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@grafanalabs.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T09:41:26.405Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-spain-remote-grafana-labs-1138638",
+    "company": "Grafana Labs",
+    "title": "Staff AI Engineer - Grafana AI/ML | Spain | Remote",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@grafanalabs.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T09:41:26.845Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-united-kingdom-remote-grafana-labs-1138637",
+    "company": "Grafana Labs",
+    "title": "Staff AI Engineer - Grafana AI/ML | United Kingdom | Remote",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@grafanalabs.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T09:41:27.323Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167818-platform-infrastructure-engineer-eu-uk-remote-m-f-d",
+    "company": "Pliant",
+    "title": "Platform Infrastructure Engineer EU/UK remote (m/f/d)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T09:41:27.815Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167817-field-partner-marketing-manager-emea",
+    "company": "Teleport",
+    "title": "Field/Partner Marketing Manager - EMEA",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T09:41:28.329Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167811-engineering-manager-authentication-authorisation-remote-m-f-d",
+    "company": "Pliant",
+    "title": "Engineering Manager - Authentication & Authorisation *remote* (m/f/d)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T09:41:28.669Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167809-staff-site-reliability-engineer-aus",
+    "company": "Teleport",
+    "title": "Staff Site Reliability Engineer - AUS",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-07T09:41:30.363Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167798-security-engineer-eu-uk-remote-m-f-d",
+    "company": "Pliant",
+    "title": "Security Engineer *EU/UK remote* (m/f/d)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T09:41:30.664Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167794-solutions-engineering-manager",
+    "company": "SolarWinds",
+    "title": "Solutions Engineering Manager",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T09:41:30.989Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/bitwarden/remote-principal-implementation-engineer-customer-support-361433",
+    "company": "Bitwarden",
+    "title": "Principal Implementation Engineer, Customer Support",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T09:41:31.391Z"
   }
 ]
