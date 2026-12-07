@@ -25403,5 +25403,45 @@
     "recipientEmail": "careers@arbeitnow.fr",
     "status": "email-failed",
     "appliedAt": "2026-12-06T18:33:18.315Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-technical-program-manager-observability-cribl-1138633",
+    "company": "Cribl",
+    "title": "Senior Staff Technical Program Manager, Observability",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@cribl.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T00:58:36.461Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/evolve-digital-gmbh/senior-operations-manager-in-remote-e-commerce-agentur-remote-243786",
+    "company": "Evolve Digital GmbH",
+    "title": "(Senior) Operations Manager in Remote E-Commerce Agentur (m/w/d) · Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T00:58:36.949Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/turnover-recruitment-gmbh/remote-werkstudentin-ai-automatisierung-business-development-berlin-142649",
+    "company": "Turnover Recruitment GmbH",
+    "title": "Remote Werkstudent:in AI, Automatisierung & Business Development (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T00:58:37.313Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-senior-machine-learning-engineer-ml-recall-search-quality-66319",
+    "company": "Constructor",
+    "title": "Senior Machine Learning Engineer: ML Recall / Search Quality",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-07T00:58:37.773Z"
   }
 ]
