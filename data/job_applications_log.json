@@ -25843,5 +25843,105 @@
     "recipientEmail": "careers@jobicy.com",
     "status": "email-failed",
     "appliedAt": "2026-12-08T09:55:01.374Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-apac-sales-partnerships-manager-pulse-id-1138731",
+    "company": "Pulse iD",
+    "title": "APAC Sales & Partnerships Manager",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@pulseid.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T21:46:26.472Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168098-freight-agent-remote-entrepreneurial-opportunity",
+    "company": "Distro",
+    "title": "Freight Agent | Remote | Entrepreneurial Opportunity!",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T21:46:26.875Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168084-lpn-lvn-remote-nurse-ft",
+    "company": "Flagler Health",
+    "title": "LPN / LVN - Remote Nurse (FT)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T21:46:27.214Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168071-ai-engineer-ffg-ai-fellowship-part-time-founding-cohort",
+    "company": "Foundry for Good",
+    "title": "AI Engineer — FFG AI Fellowship (Part-Time, Founding Cohort)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T21:46:27.668Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168054-head-of-product-growth-eu-uk-remote-m-f-d",
+    "company": "Pliant",
+    "title": "Head of Product - Growth *EU/UK remote*(m/f/d)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T21:46:28.349Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168045-staff-site-reliability-engineer-finops",
+    "company": "Sumo Logic",
+    "title": "Staff Site Reliability Engineer, FinOps",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T21:46:28.816Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168044-engineering-manager-platform-core-eu-uk-remote-m-f-d",
+    "company": "Pliant",
+    "title": "Engineering Manager - Platform Core *EU/UK remote* (m/f/d)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T21:46:29.288Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/beilmann-marketing-gmbh/creative-strategist-for-google-ads-remote-germany-spain-portugal-berlin-290960",
+    "company": "Beilmann Marketing GmbH",
+    "title": "Creative Strategist for Google Ads (m/f/d) – remote | Germany · Spain · Portugal",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T21:46:29.752Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/maia/lead-ai-engineer-remote-berlin-47925",
+    "company": "MAIA",
+    "title": "Lead AI Engineer (m/w/d) – Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T21:46:30.286Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/mymoneymatters/remote-strategic-partnerships-lead-280261",
+    "company": "Mymoneymatters",
+    "title": "Strategic Partnerships Lead",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T21:46:30.657Z"
   }
 ]
