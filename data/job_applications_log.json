@@ -25743,5 +25743,105 @@
     "recipientEmail": "careers@arbeitnow.com",
     "status": "email-failed",
     "appliedAt": "2026-12-07T23:37:07.600Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-impruvon-1138706",
+    "company": "Impruvon",
+    "title": "Head of Product",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@impruvon.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T09:54:58.001Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-gemany-remote-grafana-labs-1138691",
+    "company": "Grafana Labs",
+    "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@grafanalabs.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T09:54:58.411Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-databases-sre-sweden-remote-grafana-labs-1138690",
+    "company": "Grafana Labs",
+    "title": "Senior Software Engineer - Databases SRE | Sweden | Remote",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@grafanalabs.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T09:54:58.613Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-ai-engineer-grafana-ai-ml-sweden-remote-grafana-labs-1138682",
+    "company": "Grafana Labs",
+    "title": "Staff AI Engineer - Grafana AI/ML | Sweden | Remote",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@grafanalabs.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T09:54:59.046Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168016-senior-solutions-architect-swe",
+    "company": "GitLab",
+    "title": "Senior Solutions Architect - SWE",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T09:54:59.423Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168015-senior-solutions-architect-pl",
+    "company": "GitLab",
+    "title": "Senior Solutions Architect - PL",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T09:54:59.827Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168014-senior-solutions-architect-nl",
+    "company": "GitLab",
+    "title": "Senior Solutions Architect - NL",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T09:55:00.236Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168004-consulting-principal-cityfi",
+    "company": "CannonDesign",
+    "title": "Consulting Principal - Cityfi",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T09:55:00.644Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167986-partner-engineer-3",
+    "company": "Contentstack",
+    "title": "Partner Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T09:55:01.125Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/167976-vp-sales-strategic-partnerships",
+    "company": "Strala",
+    "title": "VP, Sales & Strategic Partnerships",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-08T09:55:01.374Z"
   }
 ]
