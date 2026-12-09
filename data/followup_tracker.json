@@ -9135,8 +9135,8 @@
     "status": "sent"
   },
   "customercare@suhana.co.in": {
-    "last_sent": "2026-11-24T09:13:18.514180",
-    "seq": 2,
+    "last_sent": "2026-12-09T11:47:09.026743",
+    "seq": 3,
     "status": "sent"
   },
   "t-w@10xvp.com": {
@@ -9200,8 +9200,8 @@
     "status": "sent"
   },
   "geral@refriango.com": {
-    "last_sent": "2026-11-24T06:43:13.466980",
-    "seq": 2,
+    "last_sent": "2026-12-09T09:26:09.646308",
+    "seq": 3,
     "status": "sent"
   },
   "c.knobel@henkel.com": {
@@ -9290,8 +9290,8 @@
     "status": "sent"
   },
   "corpcomm@dabur.com": {
-    "last_sent": "2026-11-24T10:02:33.512597",
-    "seq": 2,
+    "last_sent": "2026-12-09T12:10:53.312774",
+    "seq": 3,
     "status": "sent"
   },
   "tguijarro@iberdrola.com": {
@@ -9350,8 +9350,8 @@
     "status": "sent"
   },
   "ir.dept@jmsmucker.com": {
-    "last_sent": "2026-11-24T08:19:09.145564",
-    "seq": 2,
+    "last_sent": "2026-12-09T10:11:48.059418",
+    "seq": 3,
     "status": "sent"
   },
   "info@newlywedsfoods.com": {
@@ -10010,8 +10010,8 @@
     "status": "sent"
   },
   "info@betatron.co": {
-    "last_sent": "2026-09-07T03:47:03.624869",
-    "seq": 1,
+    "last_sent": "2026-12-09T09:49:14.203071",
+    "seq": 2,
     "status": "sent"
   },
   "jacob@carlsberggroup.com": {
@@ -86121,6 +86121,56 @@
   },
   "amenttt@abbottscustard.com": {
     "last_sent": "2026-12-07T09:24:07.442918",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anandm@diversified.com": {
+    "last_sent": "2026-12-09T07:10:07.689110",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andrea.wesp@vetter-pharma.com": {
+    "last_sent": "2026-12-09T07:33:51.925390",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andrea.giampieri@tetrapak.com": {
+    "last_sent": "2026-12-09T07:56:22.955735",
+    "seq": 1,
+    "status": "sent"
+  },
+  "amy@breakthroughenergy.org": {
+    "last_sent": "2026-12-09T08:20:30.891670",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andrea.masini@nomadfoods.com": {
+    "last_sent": "2026-12-09T08:42:36.485795",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anatolyskurov@coalfertilizers.com": {
+    "last_sent": "2026-12-09T09:04:38.314271",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andreas@mutualfunds.com": {
+    "last_sent": "2026-12-09T10:34:46.292435",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anatoly.motkin@strategeast.org": {
+    "last_sent": "2026-12-09T10:59:09.341691",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anchal@mapegroup.com": {
+    "last_sent": "2026-12-09T11:24:01.121237",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anassefrioui@realestate.com": {
+    "last_sent": "2026-12-09T12:33:22.202414",
     "seq": 1,
     "status": "sent"
   }

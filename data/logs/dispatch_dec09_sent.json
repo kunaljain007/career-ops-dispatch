@@ -1,0 +1,122 @@
+[
+  {
+    "to": "anandm@diversified.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-09T07:10:07.688869",
+    "status": "SENT"
+  },
+  {
+    "to": "andrea.wesp@vetter-pharma.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-09T07:33:51.924934",
+    "status": "SENT"
+  },
+  {
+    "to": "andrea.giampieri@tetrapak.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-09T07:56:22.955307",
+    "status": "SENT"
+  },
+  {
+    "to": "amy@breakthroughenergy.org",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-09T08:20:30.891232",
+    "status": "SENT"
+  },
+  {
+    "to": "andrea.masini@nomadfoods.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-09T08:42:36.485323",
+    "status": "SENT"
+  },
+  {
+    "to": "anatolyskurov@coalfertilizers.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-09T09:04:38.313805",
+    "status": "SENT"
+  },
+  {
+    "to": "geral@refriango.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2026-12-09T09:26:09.645799",
+    "status": "SENT"
+  },
+  {
+    "to": "info@betatron.co",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2026-12-09T09:49:14.202595",
+    "status": "SENT"
+  },
+  {
+    "to": "ir.dept@jmsmucker.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2026-12-09T10:11:48.058940",
+    "status": "SENT"
+  },
+  {
+    "to": "andreas@mutualfunds.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-09T10:34:46.291960",
+    "status": "SENT"
+  },
+  {
+    "to": "anatoly.motkin@strategeast.org",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-09T10:59:09.341135",
+    "status": "SENT"
+  },
+  {
+    "to": "anchal@mapegroup.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-09T11:24:01.120691",
+    "status": "SENT"
+  },
+  {
+    "to": "customercare@suhana.co.in",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2026-12-09T11:47:09.026277",
+    "status": "SENT"
+  },
+  {
+    "to": "corpcomm@dabur.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2026-12-09T12:10:53.312317",
+    "status": "SENT"
+  },
+  {
+    "to": "anassefrioui@realestate.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-09T12:33:22.201894",
+    "status": "SENT"
+  }
+]
