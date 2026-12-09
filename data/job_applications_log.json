@@ -25943,5 +25943,105 @@
     "recipientEmail": "careers@arbeitnow.com",
     "status": "email-failed",
     "appliedAt": "2026-12-08T21:46:30.657Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
+    "company": "Jitterbit",
+    "title": "Engineering Manager â Backend",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@jitterbit.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T06:27:28.506Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
+    "company": "Ensono",
+    "title": "Senior Project Manager, Automation & AI Transformation",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@ensono.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T06:27:29.110Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-solutions-engineer-acquisition-west-coast-remote-grafana-labs-1138739",
+    "company": "Grafana Labs",
+    "title": "Senior Solutions Engineer, Acquisition | West Coast | Remote",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@grafanalabs.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T06:27:29.504Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-regional-partner-manager-reseller-amer-lastpass-1138737",
+    "company": "LastPass",
+    "title": "Regional Partner Manager â Reseller, AMER",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@lastpass.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T06:27:30.114Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-commercial-everpure-1138736",
+    "company": "Everpure",
+    "title": "System Engineering Manager, Commercial",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@everpure.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T06:27:30.669Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/purestorage/remote-system-engineering-manager-commercial-298672",
+    "company": "purestorage",
+    "title": "System Engineering Manager, Commercial",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T06:27:31.270Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/gitlab/remote-staff-solutions-architect-ai-subject-matter-expert-359667",
+    "company": "gitlab",
+    "title": "Staff Solutions Architect, AI Subject Matter Expert",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T06:27:31.873Z"
+  },
+  {
+    "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-staff-solutions-architect-ai-subject-matter-expert-432141",
+    "company": "gitlab",
+    "title": "Staff Solutions Architect, AI Subject Matter Expert",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.fr",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T06:27:32.436Z"
+  },
+  {
+    "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-staff-solutions-architect-ai-subject-matter-expert-279399",
+    "company": "gitlab",
+    "title": "Staff Solutions Architect, AI Subject Matter Expert",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.nl",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T06:27:33.059Z"
+  },
+  {
+    "url": "https://www.arbeitnow.nl/jobs/companies/gitlab/remote-solutions-architect-nl-322627",
+    "company": "gitlab",
+    "title": "Solutions Architect - NL",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.nl",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T06:27:33.541Z"
   }
 ]
