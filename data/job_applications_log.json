@@ -26043,5 +26043,115 @@
     "recipientEmail": "careers@arbeitnow.nl",
     "status": "email-failed",
     "appliedAt": "2026-12-09T06:27:33.541Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-organizational-change-management-consultant-remote-usa-ct-et-preferred-m-files-1138766",
+    "company": "M-Files",
+    "title": "Organizational Change Management Consultant (Remote USA, CT/ET Preferred)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@mfiles.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T22:04:57.819Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762",
+    "company": "Seeq",
+    "title": "Platform Software Engineer - Staff/Principal",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@seeq.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T22:04:58.185Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168235-principal-ux-designer-2",
+    "company": "Scopely",
+    "title": "Principal UX Designer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T22:04:58.454Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168231-vp-strategic-partners-alliances",
+    "company": "Redgate",
+    "title": "VP Strategic Partners & Alliances",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T22:04:58.860Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168212-applied-ai-architect-public-sector-state-local-government",
+    "company": "Anthropic",
+    "title": "Applied AI Architect, Public Sector (State & Local Government)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@anthropic.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T22:04:59.305Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168210-hr-business-partner-epd",
+    "company": "Ashby",
+    "title": "HR Business Partner, EPD",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T22:04:59.792Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168209-internal-auditor",
+    "company": "Doximity",
+    "title": "Internal Auditor",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T22:05:00.209Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168206-applied-ai-architect-public-sector-govtech",
+    "company": "Anthropic",
+    "title": "Applied AI Architect, Public Sector (GovTech)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@anthropic.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T22:05:00.617Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168188-vice-president-marketing",
+    "company": "Acceleration Partners",
+    "title": "Vice President, Marketing",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T22:05:01.086Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168186-institutional-partnership-b2b-sales-medical-doctor-md-mexico-latam-2",
+    "company": "AMBOSS",
+    "title": "Institutional Partnership & B2B Sales (Medical Doctor - MD) - Mexico/Latam",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-09T22:05:01.360Z"
+  },
+  {
+    "url": "https://www.arbeitnow.nl/jobs/companies/all-your-bi/remote-data-engineering-manager-rotterdam-130261",
+    "company": "All Your BI",
+    "title": "Data Engineering Manager",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.nl",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-09T22:05:04.740Z"
   }
 ]
