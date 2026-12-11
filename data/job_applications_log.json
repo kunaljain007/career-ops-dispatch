@@ -26313,5 +26313,155 @@
     "recipientEmail": "careers@arbeitnow.co.uk",
     "status": "email-failed",
     "appliedAt": "2026-12-10T11:05:25.604Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-product-manager-new-verticals-midstream-health-1138826",
+    "company": "Midstream Health",
+    "title": "Forward Deployed Product Manager New Verticals",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@midstreamhealth.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T05:20:32.303Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-business-development-representative-remote-united-states-est-cst-m-files-1138824",
+    "company": "M-Files",
+    "title": "Business Development Representative (Remote, United States EST/CST)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@mfiles.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T05:20:32.702Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168393-engineering-manager-rewards",
+    "company": "Consensys",
+    "title": "Engineering Manager, Rewards",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T05:20:33.085Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168385-vp-partner-ecosystem-2",
+    "company": "Instructure",
+    "title": "VP, Partner Ecosystem",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T05:20:33.511Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168370-niva-head-of-engineering",
+    "company": "Silver.dev",
+    "title": "Niva - Head of Engineering",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T05:20:33.993Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168361-director-of-product",
+    "company": "Orcrist Technologies",
+    "title": "Director of Product",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T05:20:34.347Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168347-account-director-influencer-marketing-us-fully-remote-et-hours",
+    "company": "Kyra",
+    "title": "Account Director, Influencer Marketing (US, Fully Remote, ET Hours)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T05:20:34.724Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168345-conversion-rate-optimization-intern",
+    "company": "Golden Hippo",
+    "title": "Conversion Rate Optimization Intern",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T05:20:35.133Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168343-100-body-remote-flexible-hours-no-commute",
+    "company": "SimonMed Imaging",
+    "title": "100% Body| Remote|Flexible Hours|No Commute",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T05:20:35.666Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168340-senior-client-solutions-manager-sports-entertainment-us-remote-est-hours",
+    "company": "Kyra",
+    "title": "Senior Client Solutions Manager, Sports & Entertainment (US Remote, EST Hours)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T05:20:35.894Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168336-100-abdominal-remote-flexible-hours-no-commute",
+    "company": "SimonMed Imaging",
+    "title": "100% Abdominal || Remote Flexible Hours No Commute",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-11T05:20:38.719Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/roman-mayer-gmbh-frankfurt/wirtschaftsinformatiker-in-remote-frankfurt-am-main-181553",
+    "company": "Roman Mayer GmbH Frankfurt",
+    "title": "Wirtschaftsinformatiker/-in – Remote (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T05:20:38.982Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/roman-mayer-gmbh-frankfurt/grafikdesigner-in-remote-frankfurt-am-main-12198",
+    "company": "Roman Mayer GmbH Frankfurt",
+    "title": "Grafikdesigner/-in – Remote (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T05:20:39.384Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/roman-mayer-gmbh-frankfurt/werkstudent-in-wirtschaftsinformatik-remote-frankfurt-am-main-288632",
+    "company": "Roman Mayer GmbH Frankfurt",
+    "title": "Werkstudent/in Wirtschaftsinformatik – Remote (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T05:20:39.805Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/saltybrands/senior-projektmanager-performance-marketing-manager-mit-kundenkontakt-remote-hamburg-416872",
+    "company": "SALTYBRANDS",
+    "title": "Senior Projektmanager/ Performance Marketing Manager  (m/w/d) mit Kundenkontakt - Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T05:20:40.208Z"
   }
 ]
