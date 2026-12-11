@@ -26463,5 +26463,135 @@
     "recipientEmail": "careers@arbeitnow.com",
     "status": "email-failed",
     "appliedAt": "2026-12-11T05:20:40.208Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168527-senior-software-engineer-internal-tools-ai-automation",
+    "company": "TRM Labs",
+    "title": "Senior Software Engineer, Internal Tools & AI Automation",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T22:54:28.459Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168493-internal-developer-experience-engineer",
+    "company": "Elevenlabs",
+    "title": "Internal Developer Experience Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T22:54:28.927Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168485-global-collections-analyst-intern",
+    "company": "Dropbox",
+    "title": "Global Collections Analyst Intern",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T22:54:29.259Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168483-staff-machine-learning-engineer-4",
+    "company": "Babylist",
+    "title": "Staff Machine Learning Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T22:54:29.719Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168481-staff-engineer-site-reliability",
+    "company": "Babylist",
+    "title": "Staff Engineer, Site Reliability",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T22:54:30.189Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168468-claims-experience-advocate-french-market-netherlands-or-france-remote-2",
+    "company": "Lemonade",
+    "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T22:54:30.630Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/weiler-consult-gmbh/ai-engineer-agentic-ai-berlin-31383",
+    "company": "Weiler Consult GmbH",
+    "title": "AI Engineer, Agentic AI (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T22:54:31.129Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/teachy-education/account-manager-customer-success-psychologie-bildung-teilzeit-oder-vollzeit-remote-berlin-126592",
+    "company": "TEACHY Education",
+    "title": "Account Manager / Customer Success (m/w/d) | Psychologie & Bildung | Teilzeit oder Vollzeit | remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T22:54:31.604Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-softwaretester-qa-engineer-test-engineering-manager-web-fokus-remote-d-at-berlin-175462",
+    "company": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
+    "title": "(ISTQB) Softwaretester / QA Engineer / Test Engineering Manager • Web-Fokus • Remote (D/AT) *",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T22:54:32.175Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/artemis/remote-regional-vice-president-sales-64159",
+    "company": "Artemis",
+    "title": "Regional Vice President, Sales",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T22:54:32.479Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/adex-beratungs-gmbh/manager-gxp-digital-transformation-life-sciences-all-genders-berlin-191582",
+    "company": "AdEx Beratungs GmbH",
+    "title": "Manager GxP & Digital Transformation | Life Sciences (all genders)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-11T22:54:34.988Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/adex-beratungs-gmbh/senior-consultant-gxp-digital-transformation-life-sciences-all-genders-berlin-408635",
+    "company": "AdEx Beratungs GmbH",
+    "title": "Senior Consultant GxP & Digital Transformation | Life Sciences (all genders)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T22:54:35.297Z"
+  },
+  {
+    "url": "https://www.arbeitnow.nl/jobs/companies/cordaan/remote-recruitment-stagiair-stageplek-bij-de-afdeling-recruitment-van-cordaan-amsterdam-190722",
+    "company": "Cordaan",
+    "title": "Recruitment Stagiair - Stageplek bij de Afdeling Recruitment van Cordaan",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.nl",
+    "status": "email-failed",
+    "appliedAt": "2026-12-11T22:54:35.681Z"
   }
 ]
