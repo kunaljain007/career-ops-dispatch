@@ -9165,8 +9165,8 @@
     "status": "sent"
   },
   "wtageson@cvc.com": {
-    "last_sent": "2026-11-24T07:00:58.132326",
-    "seq": 2,
+    "last_sent": "2026-12-11T14:39:10.171577",
+    "seq": 3,
     "status": "sent"
   },
   "wisyncoir@wisynco.com": {
@@ -9245,8 +9245,8 @@
     "status": "sent"
   },
   "brendanfoley@mccormick.com": {
-    "last_sent": "2026-11-24T08:26:29.075781",
-    "seq": 2,
+    "last_sent": "2026-12-11T17:03:12.962634",
+    "seq": 3,
     "status": "sent"
   },
   "ir@henkel.com": {
@@ -9295,8 +9295,8 @@
     "status": "sent"
   },
   "tguijarro@iberdrola.com": {
-    "last_sent": "2026-11-24T11:24:56.030703",
-    "seq": 2,
+    "last_sent": "2026-12-11T15:53:14.185523",
+    "seq": 3,
     "status": "sent"
   },
   "jsnee@hormel.com": {
@@ -86171,6 +86171,66 @@
   },
   "anassefrioui@realestate.com": {
     "last_sent": "2026-12-09T12:33:22.202414",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andrew@advertisingtechnology.com": {
+    "last_sent": "2026-12-11T11:55:04.151690",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andrew@plasticsforchange.com": {
+    "last_sent": "2026-12-11T12:18:16.399628",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andrew@zonestartups.com": {
+    "last_sent": "2026-12-11T12:43:15.953506",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andrew.steer@bezosearthfund.org": {
+    "last_sent": "2026-12-11T13:05:44.753865",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andreass@pharmaceuticals.com": {
+    "last_sent": "2026-12-11T13:29:46.326156",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andy_mills@medicalsupplies.com": {
+    "last_sent": "2026-12-11T13:52:16.946340",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andreikomarov@investments.com": {
+    "last_sent": "2026-12-11T14:15:33.621818",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andresk@mil.ee": {
+    "last_sent": "2026-12-11T15:03:09.238289",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andy@137ventures.com": {
+    "last_sent": "2026-12-11T15:27:21.467565",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andrew.springate@kdrp.com": {
+    "last_sent": "2026-12-11T16:16:54.123428",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andrew.peden@bakkavor.com": {
+    "last_sent": "2026-12-11T16:40:28.463429",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andreib@meta.com": {
+    "last_sent": "2026-12-11T17:25:40.906407",
     "seq": 1,
     "status": "sent"
   }
