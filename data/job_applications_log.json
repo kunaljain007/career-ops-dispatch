@@ -26593,5 +26593,215 @@
     "recipientEmail": "careers@arbeitnow.nl",
     "status": "email-failed",
     "appliedAt": "2026-12-11T22:54:35.681Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-internal-wholesaler-protection-retirement-remote-protective-life-1138863",
+    "company": "Protective Life",
+    "title": "Senior Internal Wholesaler- Protection & Retirement (Remote)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@protectivelife.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:31.852Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-partner-solutions-architect-public-sector-everpure-1138859",
+    "company": "Everpure",
+    "title": "Partner Solutions Architect, Public Sector",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@everpure.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:32.325Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168591-solutions-architect-7",
+    "company": "Databricks",
+    "title": "Solutions Architect",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "jobs@databricks.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:32.659Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168588-fde-ai-platform-engineering-manager-corp-it",
+    "company": "Dropbox",
+    "title": "FDE & AI Platform Engineering Manager, Corp IT",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:33.167Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168585-lead-solutions-architect-generative-ai-emea-emerging-dnb-3",
+    "company": "Databricks",
+    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "jobs@databricks.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:33.653Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168582-forward-deployed-engineer-applied-ml-and-data",
+    "company": "Hopper",
+    "title": "Forward Deployed Engineer, Applied ML and Data",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:34.140Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168580-senior-product-manager-offers-loyalty-partnerships",
+    "company": "Hopper",
+    "title": "Senior Product Manager, Offers & Loyalty Partnerships",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:34.621Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168577-director-of-engineering-agentic-engineering",
+    "company": "1Password",
+    "title": "Director of Engineering, Agentic Engineering",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:35.114Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168572-engineering-manager-subledger",
+    "company": "Hopper",
+    "title": "Engineering Manager, Subledger",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:35.598Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168566-embedded-systems-staff-engineer",
+    "company": "Bugcrowd",
+    "title": "Embedded Systems Staff Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:35.898Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168563-forward-deployed-ai-engineer-travel-intelligence",
+    "company": "Hopper",
+    "title": "Forward Deployed AI Engineer, Travel Intelligence",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-12T12:10:37.745Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168559-svp-performance-partnerships-m-f-d",
+    "company": "Kayzen",
+    "title": "SVP Performance Partnerships (m/f/d)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:38.056Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168557-mentor-claude-corps-3",
+    "company": "CodePath",
+    "title": "Mentor, Claude Corps",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:38.400Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168548-senior-talent-acquisition-partner",
+    "company": "Acceleration Partners",
+    "title": "Senior Talent Acquisition Partner",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:38.865Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168546-staff-psychiatric-mental-health-nurse-practitioner-pmhnp-remote-telehealth-full-time-or-part-time-virginia",
+    "company": "Legion Health",
+    "title": "Staff Psychiatric Mental Health Nurse Practitioner (PMHNP) — Remote | Telehealth | Full-Time or Part-Time | Virginia",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:39.367Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168541-collaborating-psychiatrist-supervising-physician-md-or-do-remote-telehealth-part-time-multiple-states",
+    "company": "Legion Health",
+    "title": "Collaborating Psychiatrist / Supervising Physician (MD or DO) — Remote | Telehealth | Part-Time | Multiple States",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:39.696Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168539-business-development-manager-u-s-market-remote-mexico",
+    "company": "Palmstreet",
+    "title": "Business Development Manager – U.S. Market (Remote, Mexico)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:40.157Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-site-reliability-engineer-berlin-281565",
+    "company": "Recare Deutschland GmbH",
+    "title": "Site Reliability Engineer (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:40.610Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-gsi-partner-director-emea-34941",
+    "company": "Camunda",
+    "title": "Senior GSI Partner Director- EMEA",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:40.922Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/kooku/java-neo4j-entwickler-hr-saas-full-remote-in-de-germany-49337",
+    "company": "Kooku",
+    "title": "Java / Neo4j Entwickler (m/w/d) | HR SaaS | Full Remote in DE",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:41.392Z"
+  },
+  {
+    "url": "https://www.arbeitnow.fr/jobs/companies/keywords-intl1/remote-principal-producer-live-operations-economy-6-month-contract-electric-square-france-8977",
+    "company": "Keywords Intl1",
+    "title": "Principal Producer (Live Operations & Economy) 6 Month contract, Electric Square",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.fr",
+    "status": "email-failed",
+    "appliedAt": "2026-12-12T12:10:41.877Z"
   }
 ]
