@@ -26803,5 +26803,175 @@
     "recipientEmail": "careers@arbeitnow.fr",
     "status": "email-failed",
     "appliedAt": "2026-12-12T12:10:41.877Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-partner-manager-alliances-dach-datadog-1138895",
+    "company": "Datadog",
+    "title": "Senior Partner Manager - Alliances (DACH)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@datadog.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:13.450Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-principal-partner-manager-channels-amer-gsi-datadog-1138894",
+    "company": "Datadog",
+    "title": "Principal Partner Manager - Channels (AMER GSI)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@datadog.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:13.860Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-national-partner-manager-managed-services-providers-northeast-everpure-1138893",
+    "company": "Everpure",
+    "title": "National Partner Manager - Managed Services Providers (Northeast )",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@everpure.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:14.087Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885",
+    "company": "AECOM",
+    "title": "Senior Mechanical Engineer - US Remote",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@aecom.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:14.395Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-advertising-content-intern-benzinga-1138882",
+    "company": "Benzinga",
+    "title": "Advertising Content Intern",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@benzinga.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:14.778Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881",
+    "company": "BETSOL",
+    "title": "Staff Engineer - Contact Center Call Routing Engineer",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@betsol.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:15.181Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168706-engineering-manager-network-team-lead-3",
+    "company": "Nebius",
+    "title": "Engineering Manager/Network Team Lead",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:15.555Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168705-claims-experience-advocate-french-market-netherlands-or-france-remote-3",
+    "company": "Lemonade",
+    "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:15.914Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168694-strategy-operations-manager-global-operations-service",
+    "company": "TripActions",
+    "title": "Strategy & Operations Manager, Global Operations & Service",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:16.379Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168693-sr-solutions-architect-2",
+    "company": "Contentstack",
+    "title": "Sr. Solutions Architect",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:16.585Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168689-sr-partner-relationship-manager-agencies-3",
+    "company": "Contentstack",
+    "title": "Sr. Partner Relationship Manager, Agencies",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-13T05:04:19.719Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168684-revenue-operations-leader-strategy-planning-2",
+    "company": "Contentstack",
+    "title": "Revenue Operations Leader, Strategy & Planning",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:19.969Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168665-principal-engineer-stack",
+    "company": "Parallel Wireless",
+    "title": "Principal Engineer, Stack",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:20.454Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168657-senior-data-integration-engineer-us-remote",
+    "company": "Eleos Health",
+    "title": "Senior Data Integration Engineer (US, Remote)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:20.850Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168656-principal-machine-learning-engineer-4",
+    "company": "iFIT",
+    "title": "Principal Machine Learning Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:21.181Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/firesprite/remote-principal-cinematic-producer-production-188218",
+    "company": "Firesprite",
+    "title": "Principal Cinematic Producer - Production",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:21.404Z"
+  },
+  {
+    "url": "https://www.arbeitnow.ch/jobs/companies/sakinatou-agency/independent-business-development-partner-zurich-344958",
+    "company": "Sakinatou Agency",
+    "title": "Independent Business Development Partner",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.ch",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T05:04:21.777Z"
   }
 ]
