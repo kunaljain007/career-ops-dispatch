@@ -26973,5 +26973,135 @@
     "recipientEmail": "careers@arbeitnow.ch",
     "status": "email-failed",
     "appliedAt": "2026-12-13T05:04:21.777Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168851-senior-client-partner-app-dev-apac",
+    "company": "Reddit",
+    "title": "Senior Client Partner App Dev, APAC",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@reddit.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T20:56:27.077Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168842-solutions-architect-nl",
+    "company": "GitLab",
+    "title": "Solutions Architect - NL",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T20:56:27.555Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168841-solutions-architect-latam",
+    "company": "GitLab",
+    "title": "Solutions Architect, LATAM",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T20:56:27.879Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168840-solutions-architect-isr",
+    "company": "GitLab",
+    "title": "Solutions Architect - ISR",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T20:56:28.348Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168834-manager-solutions-architects-latam",
+    "company": "GitLab",
+    "title": "Manager, Solutions Architects LATAM",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T20:56:28.809Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168824-engineering-manager-switchboard-2",
+    "company": "GitLab",
+    "title": "Engineering Manager, Switchboard",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T20:56:29.226Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168822-senior-director-of-product-marketing-2",
+    "company": "Veriff",
+    "title": "Senior Director of Product Marketing",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T20:56:29.694Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168818-senior-solutions-architect-commercial",
+    "company": "Temporal Technologies",
+    "title": "Senior Solutions Architect, Commercial",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T20:56:30.145Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168813-senior-partner-development-manager",
+    "company": "Twilio",
+    "title": "Senior Partner Development Manager",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T20:56:30.682Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168810-technical-program-manager-embedded-software",
+    "company": "EnCharge AI",
+    "title": "Technical Program Manager - Embedded Software",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T20:56:30.981Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168805-senior-software-engineer-machine-learning-remote-us",
+    "company": "Legion Intelligence",
+    "title": "Senior Software Engineer - Machine Learning (Remote US)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-13T20:56:32.943Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168796-senior-rust-developer-senior-software-engineer-platform-remote-us",
+    "company": "Legion Intelligence",
+    "title": "Senior RUST Developer / Senior Software Engineer - Platform (Remote US)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T20:56:33.293Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/168792-principal-solutions-engineer",
+    "company": "EnCharge AI",
+    "title": "Principal Solutions Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-13T20:56:33.671Z"
   }
 ]
