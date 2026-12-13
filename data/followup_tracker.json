@@ -9255,8 +9255,8 @@
     "status": "sent"
   },
   "grace@greycroft.com": {
-    "last_sent": "2026-11-24T09:53:41.861298",
-    "seq": 2,
+    "last_sent": "2026-12-13T10:23:37.286627",
+    "seq": 3,
     "status": "sent"
   },
   "jharmening@genmills.com": {
@@ -86231,6 +86231,76 @@
   },
   "andreib@meta.com": {
     "last_sent": "2026-12-11T17:25:40.906407",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anjali@stellarisvp.com": {
+    "last_sent": "2026-12-13T09:59:13.382968",
+    "seq": 1,
+    "status": "sent"
+  },
+  "ankit_kumar@isro.gov.in": {
+    "last_sent": "2026-12-13T10:48:00.663625",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andykonwinski@intel.com": {
+    "last_sent": "2026-12-13T11:11:30.417466",
+    "seq": 1,
+    "status": "sent"
+  },
+  "ann.spellacy@irishrail.ie": {
+    "last_sent": "2026-12-13T11:34:59.773909",
+    "seq": 1,
+    "status": "sent"
+  },
+  "ankurjain@rewardsfirm.com": {
+    "last_sent": "2026-12-13T11:57:49.578550",
+    "seq": 1,
+    "status": "sent"
+  },
+  "animesh@nbventuresme.com": {
+    "last_sent": "2026-12-13T12:21:32.248229",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anil@bharat.fund": {
+    "last_sent": "2026-12-13T12:44:29.606763",
+    "seq": 1,
+    "status": "sent"
+  },
+  "angelokoo@finance.com": {
+    "last_sent": "2026-12-13T13:08:39.491761",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andyf@food.com": {
+    "last_sent": "2026-12-13T13:32:50.987951",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anke.wilkens@aquila-capital.de": {
+    "last_sent": "2026-12-13T13:57:02.258680",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anicole@splendidspoon.com": {
+    "last_sent": "2026-12-13T14:22:14.520914",
+    "seq": 1,
+    "status": "sent"
+  },
+  "andymills@medicalsupplies.com": {
+    "last_sent": "2026-12-13T14:45:30.768143",
+    "seq": 1,
+    "status": "sent"
+  },
+  "aneel@businesssoftware.com": {
+    "last_sent": "2026-12-13T15:07:11.252765",
+    "seq": 1,
+    "status": "sent"
+  },
+  "angelok@finance.com": {
+    "last_sent": "2026-12-13T15:30:15.932407",
     "seq": 1,
     "status": "sent"
   }
