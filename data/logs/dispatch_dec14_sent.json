@@ -1,0 +1,122 @@
+[
+  {
+    "to": "antonella_zibetti@cargill.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-14T10:20:25.756158",
+    "status": "SENT"
+  },
+  {
+    "to": "annikak@shipping.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-14T10:44:25.463358",
+    "status": "SENT"
+  },
+  {
+    "to": "anthony@constructionequipment.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-14T11:10:03.111170",
+    "status": "SENT"
+  },
+  {
+    "to": "antje.schubert@nomadfoods.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-14T11:33:22.112970",
+    "status": "SENT"
+  },
+  {
+    "to": "anne.farrell@irishrail.ie",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-14T11:57:00.887852",
+    "status": "SENT"
+  },
+  {
+    "to": "antonio@pharmaceuticals.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-14T12:20:03.992055",
+    "status": "SENT"
+  },
+  {
+    "to": "fransjps@bp.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2026-12-14T12:43:50.495195",
+    "status": "SENT"
+  },
+  {
+    "to": "anshul.khanna@pepsico.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-14T13:06:25.140260",
+    "status": "SENT"
+  },
+  {
+    "to": "anshul.jain@merlinentertainments.biz",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-14T13:29:21.015014",
+    "status": "SENT"
+  },
+  {
+    "to": "marvin.maerz@gpbullhound.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2026-12-14T13:54:32.786911",
+    "status": "SENT"
+  },
+  {
+    "to": "dking@tyson.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2026-12-14T14:17:56.175452",
+    "status": "SENT"
+  },
+  {
+    "to": "anne.kaye@premierfoods.co.uk",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-14T14:42:35.436424",
+    "status": "SENT"
+  },
+  {
+    "to": "annie@kleinerperkins.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-14T15:07:46.452303",
+    "status": "SENT"
+  },
+  {
+    "to": "annettel@realestate.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-14T15:31:52.598517",
+    "status": "SENT"
+  },
+  {
+    "to": "info@sakarfoods.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2026-12-14T15:55:32.238263",
+    "status": "SENT"
+  }
+]

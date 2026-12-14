@@ -9175,8 +9175,8 @@
     "status": "sent"
   },
   "dking@tyson.com": {
-    "last_sent": "2026-11-24T08:47:53.555541",
-    "seq": 2,
+    "last_sent": "2026-12-14T14:17:56.175966",
+    "seq": 3,
     "status": "sent"
   },
   "thibaut@kenvue.com": {
@@ -9240,8 +9240,8 @@
     "status": "sent"
   },
   "info@sakarfoods.com": {
-    "last_sent": "2026-11-24T09:04:15.658053",
-    "seq": 2,
+    "last_sent": "2026-12-14T15:55:32.238769",
+    "seq": 3,
     "status": "sent"
   },
   "brendanfoley@mccormick.com": {
@@ -9280,8 +9280,8 @@
     "status": "sent"
   },
   "fransjps@bp.com": {
-    "last_sent": "2026-11-24T09:03:07.963716",
-    "seq": 2,
+    "last_sent": "2026-12-14T12:43:50.495701",
+    "seq": 3,
     "status": "sent"
   },
   "mohit.malhotra@dabur.com": {
@@ -9305,8 +9305,8 @@
     "status": "sent"
   },
   "marvin.maerz@gpbullhound.com": {
-    "last_sent": "2026-11-24T12:04:12.272431",
-    "seq": 2,
+    "last_sent": "2026-12-14T13:54:32.787410",
+    "seq": 3,
     "status": "sent"
   },
   "clouse.mark@campbells.com": {
@@ -86301,6 +86301,61 @@
   },
   "angelok@finance.com": {
     "last_sent": "2026-12-13T15:30:15.932407",
+    "seq": 1,
+    "status": "sent"
+  },
+  "antonella_zibetti@cargill.com": {
+    "last_sent": "2026-12-14T10:20:25.756427",
+    "seq": 1,
+    "status": "sent"
+  },
+  "annikak@shipping.com": {
+    "last_sent": "2026-12-14T10:44:25.463860",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anthony@constructionequipment.com": {
+    "last_sent": "2026-12-14T11:10:03.111639",
+    "seq": 1,
+    "status": "sent"
+  },
+  "antje.schubert@nomadfoods.com": {
+    "last_sent": "2026-12-14T11:33:22.113433",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anne.farrell@irishrail.ie": {
+    "last_sent": "2026-12-14T11:57:00.888366",
+    "seq": 1,
+    "status": "sent"
+  },
+  "antonio@pharmaceuticals.com": {
+    "last_sent": "2026-12-14T12:20:03.992541",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anshul.khanna@pepsico.com": {
+    "last_sent": "2026-12-14T13:06:25.140771",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anshul.jain@merlinentertainments.biz": {
+    "last_sent": "2026-12-14T13:29:21.015513",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anne.kaye@premierfoods.co.uk": {
+    "last_sent": "2026-12-14T14:42:35.436915",
+    "seq": 1,
+    "status": "sent"
+  },
+  "annie@kleinerperkins.com": {
+    "last_sent": "2026-12-14T15:07:46.452821",
+    "seq": 1,
+    "status": "sent"
+  },
+  "annettel@realestate.com": {
+    "last_sent": "2026-12-14T15:31:52.599054",
     "seq": 1,
     "status": "sent"
   }
