@@ -27103,5 +27103,85 @@
     "recipientEmail": "careers@jobicy.com",
     "status": "email-failed",
     "appliedAt": "2026-12-13T20:56:33.671Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915",
+    "company": "Twilio",
+    "title": "Senior/Staff Engineer - Agent Shield",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@twilio.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-15T07:21:16.323Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/162188-director-revenue-enablement-technical-skills-enablement-remote-eligible",
+    "company": "Smartsheet",
+    "title": "Director, Revenue Enablement - Technical Skills Enablement (Remote Eligible)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-15T07:21:16.652Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/162169-principal-enterprise-onboarding-manager",
+    "company": "ClassDojo",
+    "title": "Principal Enterprise Onboarding Manager",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-15T07:21:16.866Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/162144-director-of-partnerships-brazil",
+    "company": "Fastly",
+    "title": "Director of Partnerships - Brazil",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-15T07:21:17.209Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-kubernetes-openshift-betrieb-offentlicher-sektor-100-remote-in-deutschland-363106",
+    "company": "ACT DIGITAL Deutschland GmbH",
+    "title": "DevOps Engineer (m/w/d) Kubernetes & OpenShift Betrieb | Öffentlicher Sektor | 100 % remote in Deutschland",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-15T07:21:17.388Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-ki-plattform-offentlicher-sektor-100-remote-in-deutschland-452511",
+    "company": "ACT DIGITAL Deutschland GmbH",
+    "title": "DevOps Engineer (m/w/d) KI-Plattform | Öffentlicher Sektor | 100 % remote in Deutschland",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-15T07:21:17.765Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/adhoq/senior-account-manager-affiliate-manager-dating-remote-europe-3h-cet-overlap-london-214840",
+    "company": "Adhoq",
+    "title": "Senior Account Manager / Affiliate Manager (Dating) | Remote (Europe, ±3h CET overlap)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-15T07:21:18.106Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/remote-head-of-ai-expansion-london-82442",
+    "company": "Tether Operations Limited",
+    "title": "Head of AI Expansion",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-15T07:21:18.453Z"
   }
 ]
