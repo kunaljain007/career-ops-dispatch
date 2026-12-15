@@ -9180,8 +9180,8 @@
     "status": "sent"
   },
   "thibaut@kenvue.com": {
-    "last_sent": "2026-11-24T11:23:28.437090",
-    "seq": 2,
+    "last_sent": "2026-12-15T20:16:29.124508",
+    "seq": 3,
     "status": "sent"
   },
   "rohit.sharma@magicpin.in": {
@@ -9410,8 +9410,8 @@
     "status": "sent"
   },
   "sjohari@blackrock.com": {
-    "last_sent": "2026-11-27T08:47:20.086971",
-    "seq": 2,
+    "last_sent": "2026-12-15T18:44:41.730224",
+    "seq": 3,
     "status": "sent"
   },
   "ford.beth@landolakesinc.com": {
@@ -86356,6 +86356,71 @@
   },
   "annettel@realestate.com": {
     "last_sent": "2026-12-14T15:31:52.599054",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anup@nic.in": {
+    "last_sent": "2026-12-15T16:24:01.887762",
+    "seq": 1,
+    "status": "sent"
+  },
+  "aponte@shipping.com": {
+    "last_sent": "2026-12-15T16:47:34.587876",
+    "seq": 1,
+    "status": "sent"
+  },
+  "antti@elevatorsescalators.com": {
+    "last_sent": "2026-12-15T17:09:57.069519",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anupam.ban@rvnl.org": {
+    "last_sent": "2026-12-15T17:33:52.172074",
+    "seq": 1,
+    "status": "sent"
+  },
+  "arampell@a16z.com": {
+    "last_sent": "2026-12-15T17:57:06.547739",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anushka.khanna@niifindia.in": {
+    "last_sent": "2026-12-15T18:21:13.385973",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anuraag.srivastava@rainshine.com": {
+    "last_sent": "2026-12-15T19:08:22.636449",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anuja@socialalpha.org": {
+    "last_sent": "2026-12-15T19:31:16.352866",
+    "seq": 1,
+    "status": "sent"
+  },
+  "apalmieri@eccbc.com": {
+    "last_sent": "2026-12-15T19:54:16.303676",
+    "seq": 1,
+    "status": "sent"
+  },
+  "ar@dsb.dk": {
+    "last_sent": "2026-12-15T20:39:25.000253",
+    "seq": 1,
+    "status": "sent"
+  },
+  "aolama@savola.com": {
+    "last_sent": "2026-12-15T21:02:43.320404",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anurag-bisht@dudhsagardairy.coop": {
+    "last_sent": "2026-12-15T21:25:54.525132",
+    "seq": 1,
+    "status": "sent"
+  },
+  "anup@1crowd.co": {
+    "last_sent": "2026-12-15T21:48:30.221314",
     "seq": 1,
     "status": "sent"
   }

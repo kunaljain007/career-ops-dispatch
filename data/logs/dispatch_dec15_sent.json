@@ -1,0 +1,122 @@
+[
+  {
+    "to": "anup@nic.in",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-15T16:24:01.887491",
+    "status": "SENT"
+  },
+  {
+    "to": "aponte@shipping.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-15T16:47:34.587494",
+    "status": "SENT"
+  },
+  {
+    "to": "antti@elevatorsescalators.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-15T17:09:57.069077",
+    "status": "SENT"
+  },
+  {
+    "to": "anupam.ban@rvnl.org",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-15T17:33:52.171469",
+    "status": "SENT"
+  },
+  {
+    "to": "arampell@a16z.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-15T17:57:06.547243",
+    "status": "SENT"
+  },
+  {
+    "to": "anushka.khanna@niifindia.in",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-15T18:21:13.385523",
+    "status": "SENT"
+  },
+  {
+    "to": "sjohari@blackrock.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2026-12-15T18:44:41.729084",
+    "status": "SENT"
+  },
+  {
+    "to": "anuraag.srivastava@rainshine.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-15T19:08:22.636027",
+    "status": "SENT"
+  },
+  {
+    "to": "anuja@socialalpha.org",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-15T19:31:16.352385",
+    "status": "SENT"
+  },
+  {
+    "to": "apalmieri@eccbc.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-15T19:54:16.303135",
+    "status": "SENT"
+  },
+  {
+    "to": "thibaut@kenvue.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2026-12-15T20:16:29.123995",
+    "status": "SENT"
+  },
+  {
+    "to": "ar@dsb.dk",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-15T20:39:24.999755",
+    "status": "SENT"
+  },
+  {
+    "to": "aolama@savola.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-15T21:02:43.319855",
+    "status": "SENT"
+  },
+  {
+    "to": "anurag-bisht@dudhsagardairy.coop",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-15T21:25:54.524640",
+    "status": "SENT"
+  },
+  {
+    "to": "anup@1crowd.co",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2026-12-15T21:48:30.220773",
+    "status": "SENT"
+  }
+]
