@@ -27563,5 +27563,45 @@
     "recipientEmail": "careers@arbeitnow.ch",
     "status": "email-failed",
     "appliedAt": "2026-12-16T15:06:02.426Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
+    "company": "Reign",
+    "title": "Staff Engineer AI Native Commerce",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@reign.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T22:54:10.498Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-137673",
+    "company": "Digistore24",
+    "title": "Client Success Manager - 100% Remote (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T22:54:10.875Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349",
+    "company": "Sidekick Network GmbH & Co. KG",
+    "title": "Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T22:54:11.190Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/teachy-education/account-manager-customer-success-psychologie-bildung-vollzeit-remote-berlin-318871",
+    "company": "TEACHY Education",
+    "title": "Account Manager / Customer Success (m/w/d) | Psychologie & Bildung | Vollzeit | remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T22:54:11.628Z"
   }
 ]
