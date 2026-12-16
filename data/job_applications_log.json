@@ -27183,5 +27183,125 @@
     "recipientEmail": "careers@arbeitnow.co.uk",
     "status": "email-failed",
     "appliedAt": "2026-12-15T07:21:18.453Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-public-sector-partnerships-us-elevenlabs-1138975",
+    "company": "ElevenLabs",
+    "title": "Public Sector Partnerships - US",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@elevenlabs.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T03:29:13.838Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
+    "company": "ElevenLabs",
+    "title": "Engineering - Internal AI Transformation",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@elevenlabs.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T03:29:14.357Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-principal-sales-compensation-consultant-guidewire-1138957",
+    "company": "Guidewire",
+    "title": "Principal Sales Compensation Consultant",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@guidewire.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T03:29:14.707Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169232-senior-engineering-manager-payments-100-remote-within-spain",
+    "company": "Docplanner",
+    "title": "Senior Engineering Manager – Payments (100% Remote within Spain)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T03:29:15.103Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169231-site-reliability-engineer-f-m-d-2",
+    "company": "ecosio",
+    "title": "Site Reliability Engineer (f/m/d)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T03:29:15.414Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169229-fuse-ai-engineer-people-operations",
+    "company": "Silver.dev",
+    "title": "Fuse - AI Engineer, People Operations",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T03:29:15.857Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169226-senior-engineering-manager-payments-100-remote-within-poland",
+    "company": "Docplanner",
+    "title": "Senior Engineering Manager – Payments (100% Remote within Poland)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T03:29:16.261Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169223-fuse-forward-deployed-engineer-business-optimization",
+    "company": "Silver.dev",
+    "title": "Fuse - Forward Deployed Engineer, Business Optimization",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T03:29:16.699Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169219-director-partnerships-europe",
+    "company": "Cloudbeds",
+    "title": "Director Partnerships, Europe",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T03:29:17.251Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169193-senior-engineering-manager-data-platform",
+    "company": "brightwheel",
+    "title": "Senior Engineering Manager, Data Platform",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T03:29:17.582Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169189-director-brand-partnerships",
+    "company": "iSpot",
+    "title": "Director, Brand Partnerships",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-16T03:29:20.200Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/senior-data-engineer-deutschlandweit-remote-oder-hybrid-in-berlin-102460",
+    "company": "Arsipa GmbH",
+    "title": "(Senior) Data Engineer (w/m/d) - deutschlandweit remote oder hybrid in Berlin",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T03:29:20.519Z"
   }
 ]
