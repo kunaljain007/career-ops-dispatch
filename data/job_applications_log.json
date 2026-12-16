@@ -27303,5 +27303,265 @@
     "recipientEmail": "careers@arbeitnow.com",
     "status": "email-failed",
     "appliedAt": "2026-12-16T03:29:20.519Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-talent-development-internship-masters-or-phd-j-s-held-llc-1139009",
+    "company": "J.S. Held LLC",
+    "title": "Talent Development Internship (Master's or PHD)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@jsheldllc.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:46.748Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
+    "company": "NVIDIA",
+    "title": "Senior Forward Deployed Engineer, Post-Training",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@nvidia.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:47.224Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169480-site-reliability-engineer-8",
+    "company": "Elevenlabs",
+    "title": "Site Reliability Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:47.572Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169479-affiliate-manager-remote-estonia-2",
+    "company": "EverAI",
+    "title": "Affiliate Manager (Remote - Estonia)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:48.059Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169477-affiliate-manager-remote-ukraine-2",
+    "company": "EverAI",
+    "title": "Affiliate Manager (Remote - Ukraine)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:48.395Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169474-affiliate-manager-remote-italy-2",
+    "company": "EverAI",
+    "title": "Affiliate Manager (Remote - Italy)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:48.814Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169472-affiliate-manager-remote-turkey-2",
+    "company": "EverAI",
+    "title": "Affiliate Manager (Remote - Turkey)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:49.222Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169468-affiliate-manager-remote-bulgaria-2",
+    "company": "EverAI",
+    "title": "Affiliate Manager (Remote - Bulgaria)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:49.772Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169464-public-sector-partnerships-australia-3",
+    "company": "Elevenlabs",
+    "title": "Public Sector Partnerships - Australia",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:50.273Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169463-affiliate-manager-remote-lithuania-2",
+    "company": "EverAI",
+    "title": "Affiliate Manager (Remote - Lithuania)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:50.545Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169451-affiliate-manager-remote-uae-2",
+    "company": "EverAI",
+    "title": "Affiliate Manager (Remote - UAE)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-16T15:05:54.920Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169449-customer-growth-advisory-lead",
+    "company": "RevenueCat",
+    "title": "Customer Growth Advisory Lead",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:55.195Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169443-principal-clinical-product",
+    "company": "Headway.co",
+    "title": "Principal, Clinical Product",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:56.605Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169442-senior-engineering-manager-infrastructure",
+    "company": "Headway.co",
+    "title": "Senior Engineering Manager (Infrastructure)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:57.036Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169439-bda-team-lead-care-partnerships",
+    "company": "Headway.co",
+    "title": "BDA Team Lead, Care Partnerships",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:57.399Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169438-senior-engineering-manager-patient-new-verticals",
+    "company": "Headway.co",
+    "title": "Senior Engineering Manager (Patient New Verticals)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:57.641Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169421-business-development-lead-care-partnerships",
+    "company": "Headway.co",
+    "title": "Business Development Lead, Care Partnerships",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:58.060Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169418-principal-safety-and-risk-management",
+    "company": "Headway.co",
+    "title": "Principal, Safety and Risk Management",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:58.432Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/uplifts-gmbh-shopify-cro-agentur/e-commerce-consultant-remote-oder-vor-ort-in-dusseldorf-berlin-320409",
+    "company": "Uplifts GmbH: Shopify-/ CRO-Agentur",
+    "title": "E-Commerce Consultant (m/w/d) Remote oder vor Ort in Düsseldorf",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:58.702Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/hugo-schenk-ug-haftungsbeschrankt/recruiter-nearshore-contracting-100-remote-within-the-eu-berlin-435900",
+    "company": "Hugo Schenk UG (haftungsbeschränkt)",
+    "title": "Recruiter (m/f/d) - Nearshore & Contracting - 100% Remote within the EU",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:05:59.957Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-senior-drupal-back-end-lead-remote-berlin-77577",
+    "company": "B-works",
+    "title": "Freelance Senior Drupal Back-end Lead (m/f/d), remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:06:00.223Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-devops-engineer-drupal-hosting-and-ci-cd-part-time-remote-berlin-69098",
+    "company": "B-works",
+    "title": "Freelance DevOps Engineer, Drupal Hosting and CI/CD (m/f/d), part-time, remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:06:00.662Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-qa-engineer-drupal-and-accessibility-part-time-remote-berlin-15848",
+    "company": "B-works",
+    "title": "Freelance QA Engineer, Drupal and Accessibility (m/f/d), part-time, remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:06:01.061Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-senior-drupal-front-end-developer-remote-berlin-110898",
+    "company": "B-works",
+    "title": "Freelance Senior Drupal Front-end Developer (m/f/d), remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:06:01.545Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/b-works/freelance-drupal-back-end-developer-migration-remote-berlin-247948",
+    "company": "B-works",
+    "title": "Freelance Drupal Back-end Developer, Migration (m/f/d), remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:06:02.059Z"
+  },
+  {
+    "url": "https://www.arbeitnow.ch/jobs/companies/nowon-ag/data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
+    "company": "nowon AG",
+    "title": "Data & ML Engineer – Music Data Infrastructure & Intelligence",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.ch",
+    "status": "email-failed",
+    "appliedAt": "2026-12-16T15:06:02.426Z"
   }
 ]
