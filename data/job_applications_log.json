@@ -27603,5 +27603,25 @@
     "recipientEmail": "careers@arbeitnow.com",
     "status": "email-failed",
     "appliedAt": "2026-12-16T22:54:11.628Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-engineering-manager-infrastructure-operations-all-genders-berlin-445616",
+    "company": "Distribusion Technologies",
+    "title": "Engineering Manager, Infrastructure & Operations (all genders)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-17T03:01:07.499Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-germany-122102",
+    "company": "Hilobyaktiia",
+    "title": "Machine Learning Engineer (m/f/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-17T03:01:08.119Z"
   }
 ]
