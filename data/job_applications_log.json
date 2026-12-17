@@ -27623,5 +27623,45 @@
     "recipientEmail": "careers@arbeitnow.com",
     "status": "email-failed",
     "appliedAt": "2026-12-17T03:01:08.119Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
+    "company": "VetsEZ",
+    "title": "HealthShare Engineer (Remote Opportunity)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@vetsez.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-17T10:46:37.332Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/155963-senior-ai-engineer-gtm",
+    "company": "Paddle",
+    "title": "Senior AI Engineer (GTM)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-17T10:46:37.829Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/162626-director-product-communications-and-special-projects",
+    "company": "Amplify",
+    "title": "Director, Product Communications and Special Projects",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-17T10:46:38.179Z"
+  },
+  {
+    "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-france-472805",
+    "company": "Hilobyaktiia",
+    "title": "Machine Learning Engineer (m/f/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.fr",
+    "status": "email-failed",
+    "appliedAt": "2026-12-17T10:46:38.649Z"
   }
 ]
