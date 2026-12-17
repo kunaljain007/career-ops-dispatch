@@ -27663,5 +27663,95 @@
     "recipientEmail": "careers@arbeitnow.fr",
     "status": "email-failed",
     "appliedAt": "2026-12-17T10:46:38.649Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062",
+    "company": "Red Hat",
+    "title": "Principal Technical Support Engineer",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@redhat.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-17T17:04:30.182Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-manager-solutions-architecture-fsi-solution-architect-manager-nvidia-1139053",
+    "company": "NVIDIA",
+    "title": "Manager, Solutions Architecture - FSI Solution Architect Manager",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@nvidia.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-17T17:04:30.718Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169658-senior-software-engineer-agentic-customer-platform-poland-remote-b2b-3",
+    "company": "Samsara",
+    "title": "Senior Software Engineer, Agentic Customer Platform (Poland, Remote, B2B)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-17T17:04:31.083Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/gluckstoff-gmbh/e-commerce-performance-marketing-manager-d2c-lead-remote-berlin-214967",
+    "company": "Glückstoff GmbH",
+    "title": "E-Commerce & Performance Marketing Manager (m/w/d): D2C Lead, Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-17T17:04:31.555Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/akhil-burodienstleistung/teamleitung-personalfuhrung-100-remote-minijob-teilzeit-oder-vollzeit-berlin-168394",
+    "company": "Akhil - Bürodienstleistung",
+    "title": "Teamleitung Personalführung (m/w/d), 100% remote - Minijob, Teilzeit oder Vollzeit",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-17T17:04:31.887Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-253487",
+    "company": "Presales Unleashed GmbH",
+    "title": "AI Engineer (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-17T17:04:32.362Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/remote-data-engineering-manager-berlin-220154",
+    "company": "All Your BI",
+    "title": "Data Engineering Manager",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-17T17:04:32.913Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-97316",
+    "company": "Digistore24",
+    "title": "Client Success Manager - 100% Remote (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-17T17:04:33.325Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/gp-triage/technical-lead-head-of-engineering-london-247862",
+    "company": "GP Triage",
+    "title": "Technical Lead / Head of Engineering",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-17T17:04:33.875Z"
   }
 ]
