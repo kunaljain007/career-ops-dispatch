@@ -27853,5 +27853,115 @@
     "recipientEmail": "careers@arbeitnow.ch",
     "status": "email-failed",
     "appliedAt": "2026-12-18T07:45:53.246Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-applied-protocol-cryptographer-100-remote-tether-operations-limited-1139104",
+    "company": "Tether Operations Limited",
+    "title": "Applied Protocol Cryptographer (100% remote)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@tetheroperationslimited.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T14:41:33.823Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169750-principal-data-analyst",
+    "company": "Tendo",
+    "title": "Principal Data Analyst",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T14:41:34.403Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169749-principal-content-marketer",
+    "company": "Zocks",
+    "title": "Principal Content Marketer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T14:41:34.805Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169737-engineering-manager-architecture-engineering",
+    "company": "GitLab",
+    "title": "Engineering Manager, Architecture Engineering",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T14:41:35.265Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169728-site-reliability-engineer-9",
+    "company": "Ping Identity",
+    "title": "Site Reliability Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T14:41:35.738Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169725-senior-principal-value-advisor",
+    "company": "Ping Identity",
+    "title": "Senior Principal Value Advisor",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T14:41:36.318Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169720-principal-technical-consultant-2",
+    "company": "Ping Identity",
+    "title": "Principal Technical Consultant",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T14:41:36.994Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169715-software-engineering-internship-remote-vehicle-assistance-rva",
+    "company": "Motional",
+    "title": "Software Engineering Internship, Remote Vehicle Assistance (RVA)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T14:41:37.582Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169712-engineering-manager-performance-reliability",
+    "company": "Feedzai",
+    "title": "Engineering Manager - Performance & Reliability",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T14:41:38.256Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169710-agency-partner-manager-midwest-region",
+    "company": "Lemonade",
+    "title": "Agency Partner Manager-Midwest Region",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T14:41:38.666Z"
+  },
+  {
+    "url": "https://www.arbeitnow.ch/jobs/companies/qiibee/head-of-customer-success-loyalty-and-partner-platforms-b2b-zug-235341",
+    "company": "qiibee",
+    "title": "Head of Customer Success - Loyalty and Partner Platforms (B2B)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.ch",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-18T14:41:41.743Z"
   }
 ]
