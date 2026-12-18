@@ -27753,5 +27753,105 @@
     "recipientEmail": "careers@arbeitnow.co.uk",
     "status": "email-failed",
     "appliedAt": "2026-12-17T17:04:33.875Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-service-operations-lead-valsoft-corporation-1139083",
+    "company": "Valsoft Corporation",
+    "title": "Service Operations Lead",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@valsoftcorporation.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T07:45:50.162Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169698-mid-market-platform-partner",
+    "company": "Life360",
+    "title": "Mid Market Platform Partner",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T07:45:50.546Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169696-forward-deployed-engineer-us",
+    "company": "ArmorCode Inc.",
+    "title": "Forward Deployed Engineer (US)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T07:45:50.787Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169695-director-sales-gtm-business-partner-growth-productivity-ai-transformation",
+    "company": "Life360",
+    "title": "Director, Sales GTM Business Partner (Growth, Productivity & AI Transformation)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T07:45:51.163Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169678-senior-manager-life-sciences-partnerships",
+    "company": "Freshpaint",
+    "title": "Senior Manager, Life Sciences Partnerships",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T07:45:51.386Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169675-principal-employment-counsel-2",
+    "company": "Skillsoft",
+    "title": "Principal, Employment Counsel",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T07:45:51.757Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/162977-principal-software-engineer-infrastructure",
+    "company": "Reddit",
+    "title": "Principal Software Engineer, Infrastructure",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@reddit.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T07:45:52.146Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/162970-engineering-manager-ranking-platform",
+    "company": "Reddit",
+    "title": "Engineering Manager, Ranking Platform",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@reddit.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T07:45:52.529Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-technical-program-manager-software-63170",
+    "company": "Swarmaero",
+    "title": "Technical Program Manager, Software",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T07:45:53.043Z"
+  },
+  {
+    "url": "https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829",
+    "company": "Hilobyaktiia",
+    "title": "Machine Learning Engineer (m/f/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.ch",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T07:45:53.246Z"
   }
 ]
