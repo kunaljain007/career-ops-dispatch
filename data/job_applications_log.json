@@ -27963,5 +27963,65 @@
     "recipientEmail": "careers@arbeitnow.ch",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-12-18T14:41:41.743Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169893-senior-engineering-manager-data-ai",
+    "company": "Alvys",
+    "title": "Senior Engineering Manager, Data & AI",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T19:29:36.226Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169793-staff-machine-learning-engineer-pricing-and-customization",
+    "company": "Hopper",
+    "title": "Staff Machine Learning Engineer, Pricing and Customization",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T19:29:36.829Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169791-chief-commercial-officer-crew-solutions",
+    "company": "HRS",
+    "title": "Chief Commercial Officer - Crew Solutions",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T19:29:37.297Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/lumiform/senior-devops-engineer-remote-full-time-berlin-59249",
+    "company": "Lumiform",
+    "title": "Senior DevOps Engineer (remote, full-time)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T19:29:37.869Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/digistore24/client-success-manager-100-remote-hanover-101960",
+    "company": "Digistore24",
+    "title": "Client Success Manager - 100% Remote (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T19:29:38.359Z"
+  },
+  {
+    "url": "https://www.arbeitnow.ch/jobs/companies/cyberunity-ag/head-of-product-security-a-zurich-276757",
+    "company": "cyberunity AG",
+    "title": "Head of Product Security (a)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.ch",
+    "status": "email-failed",
+    "appliedAt": "2026-12-18T19:29:38.969Z"
   }
 ]
