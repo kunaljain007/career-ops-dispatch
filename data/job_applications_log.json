@@ -28163,5 +28163,125 @@
     "recipientEmail": "careers@gitlab.com",
     "status": "email-failed",
     "appliedAt": "2026-12-19T03:56:40.315Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217",
+    "company": "Nectar",
+    "title": "Senior Engineering Manager",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@nectar.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T09:54:31.208Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-director-of-ai-operations-appgate-cybersecurity-inc-1139215",
+    "company": "AppGate Cybersecurity, Inc.",
+    "title": "Director of AI Operations",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@appgatecybersecurityinc.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T09:54:31.674Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-united-kingdom-clickhouse-1139156",
+    "company": "ClickHouse",
+    "title": "Solutions Architect - United Kingdom",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@clickhouse.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T09:54:32.018Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-united-kingdom-clickhouse-1139144",
+    "company": "ClickHouse",
+    "title": "Commercial Solutions Architect - United Kingdom",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@clickhouse.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T09:54:32.548Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-sweden-clickhouse-1139138",
+    "company": "ClickHouse",
+    "title": "Solutions Architect - Sweden",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@clickhouse.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T09:54:32.868Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169957-cardiac-group-education-instructor",
+    "company": "Aviary Health",
+    "title": "Cardiac Group Education Instructor",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T09:54:33.330Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169941-national-partner-manager-2",
+    "company": "Nextiva",
+    "title": "National Partner Manager",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T09:54:33.797Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169940-global-procurement-manager-interim-6-month-contract-100-remote-2",
+    "company": "Docplanner",
+    "title": "Global Procurement Manager | Interim 6 Month Contract | 100% Remote",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T09:54:34.270Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/163134-ai-researcher-3",
+    "company": "Hume AI",
+    "title": "AI Researcher",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T09:54:34.836Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/hirehire/remote-staff-engineer-voyagu-103794",
+    "company": "Hirehire",
+    "title": "Staff Engineer | Voyagu",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T09:54:35.162Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/datadog/remote-senior-partner-manager-channels-central-emea-424136",
+    "company": "Datadog",
+    "title": "Senior Partner Manager - Channels (Central EMEA)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-19T09:54:37.126Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-machine-learning-engineer-ranking-personalization-263238",
+    "company": "Constructor",
+    "title": "Machine Learning Engineer: Ranking & Personalization",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T09:54:37.403Z"
   }
 ]
