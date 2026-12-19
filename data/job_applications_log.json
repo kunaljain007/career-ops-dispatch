@@ -28153,5 +28153,15 @@
     "recipientEmail": "careers@arbeitnow.fr",
     "status": "email-failed",
     "appliedAt": "2026-12-18T23:21:34.800Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-architecture-engineering-gitlab-1139128",
+    "company": "GitLab",
+    "title": "Engineering Manager, Architecture Engineering",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@gitlab.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T03:56:40.315Z"
   }
 ]
