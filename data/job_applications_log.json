@@ -28283,5 +28283,95 @@
     "recipientEmail": "careers@arbeitnow.co.uk",
     "status": "email-failed",
     "appliedAt": "2026-12-19T09:54:37.403Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-iii-infrastructure-team-remote-crowdstrike-1139237",
+    "company": "CrowdStrike",
+    "title": "Full Stack Engineer III - Infrastructure team (Remote)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@crowdstrike.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T15:22:19.617Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170023-partner-marketing-manager-3",
+    "company": "Wellhub",
+    "title": "Partner Marketing Manager",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T15:22:20.059Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170018-staff-solutions-architect-australia",
+    "company": "Temporal Technologies",
+    "title": "Staff Solutions Architect, Australia",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T15:22:20.309Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170007-principal-product-manager-professional-trading-tools-experience",
+    "company": "OKX",
+    "title": "Principal Product Manager - Professional Trading Tools & Experience",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T15:22:20.682Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170005-country-manager-uk",
+    "company": "Tin Can",
+    "title": "Country Manager, UK",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T15:22:20.924Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/169986-senior-client-partner-programmatic-chicago-la",
+    "company": "Life360",
+    "title": "Senior Client Partner, Programmatic - Chicago/LA",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T15:22:21.354Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/peters-und-partner/founding-advisor-einkaufsdienstleistung-freie-mitarbeit-remote-reichartshausen-84438",
+    "company": "Peters und Partner",
+    "title": "Founding Advisor (m/w/d) Einkaufsdienstleistung – Freie Mitarbeit, remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T15:22:21.789Z"
+  },
+  {
+    "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-nlp-generative-ai-engineer-english-and-french-france-150455",
+    "company": "Intetics 2",
+    "title": "NLP / Generative AI Engineer (English and French)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.fr",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T15:22:22.260Z"
+  },
+  {
+    "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-ml-engineer-ai-architect-english-and-french-france-265061",
+    "company": "Intetics 2",
+    "title": "ML Engineer / AI Architect (English and French)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.fr",
+    "status": "email-failed",
+    "appliedAt": "2026-12-19T15:22:22.786Z"
   }
 ]
