@@ -28383,5 +28383,35 @@
     "recipientEmail": "careers@arbeitnow.co.uk",
     "status": "email-failed",
     "appliedAt": "2026-12-20T01:41:13.258Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-it-compliance-operations-lead-ethena-1139252",
+    "company": "Ethena",
+    "title": "IT & Compliance Operations Lead",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@ethena.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T07:37:32.686Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/163272-principal-staff-product-manager-risk-advisory",
+    "company": "Fieldguide",
+    "title": "Principal/Staff Product Manager, Risk Advisory",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T07:37:33.131Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/evolution-ai/social-media-manager-remote-quereinsteiger-berlin-296067",
+    "company": "Evolution AI",
+    "title": "Social Media Manager - Remote - Quereinsteiger",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T07:37:33.370Z"
   }
 ]
