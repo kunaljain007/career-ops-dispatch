@@ -28573,5 +28573,65 @@
     "recipientEmail": "careers@arbeitnow.co.uk",
     "status": "email-failed",
     "appliedAt": "2026-12-20T14:04:56.160Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170195-senior-engineering-manager-4",
+    "company": "FirstPrinciples",
+    "title": "Senior Engineering Manager",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T19:03:09.226Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170193-forward-deployed-engineer-east",
+    "company": "Ent",
+    "title": "Forward Deployed Engineer, East",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "jobs@gopigment.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T19:03:09.759Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170186-ai-engineer-8",
+    "company": "Ent",
+    "title": "AI Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "jobs@gopigment.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T19:03:10.199Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170178-labor-employment-partner",
+    "company": "Scale LLP",
+    "title": "Labor & Employment Partner",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T19:03:10.729Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/provipanda-gmbh/operations-lead-business-operations-customer-relations-berlin-253703",
+    "company": "ProviPanda GmbH",
+    "title": "Operations Lead (m/w/d), Business Operations & Customer Relations",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T19:03:11.160Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/neobim-gmbh/content-marketing-manager-content-creator-linkedin-video-100-remote-karlsruhe-486691",
+    "company": "neoBIM GmbH",
+    "title": "Content Marketing Manager / Content Creator (m/w/d) – LinkedIn & Video – 100 % Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T19:03:11.691Z"
   }
 ]
