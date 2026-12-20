@@ -28373,5 +28373,15 @@
     "recipientEmail": "careers@arbeitnow.fr",
     "status": "email-failed",
     "appliedAt": "2026-12-19T15:22:22.786Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-principal-data-engineer-95791",
+    "company": "Baringa",
+    "title": "Principal Data Engineer",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T01:41:13.258Z"
   }
 ]
