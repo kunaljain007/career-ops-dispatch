@@ -28633,5 +28633,25 @@
     "recipientEmail": "careers@arbeitnow.com",
     "status": "email-failed",
     "appliedAt": "2026-12-20T19:03:11.691Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-87342",
+    "company": "Presales Unleashed GmbH",
+    "title": "AI Engineer (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T23:04:31.077Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/anna-maria-witzgall/werkstudent-linkedin-copywriting-outreach-10-bis-20-std-woche-100-remote-start-asap-bamberg-145614",
+    "company": "Anna-Maria Witzgall",
+    "title": "Werkstudent LinkedIn Copywriting & Outreach (10 bis 20 Std./Woche | 100 % remote | Start ASAP)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T23:04:31.584Z"
   }
 ]
