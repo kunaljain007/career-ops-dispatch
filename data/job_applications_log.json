@@ -28413,5 +28413,165 @@
     "recipientEmail": "careers@arbeitnow.com",
     "status": "email-failed",
     "appliedAt": "2026-12-20T07:37:33.370Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
+    "company": "CDW",
+    "title": "Principal Security Engineer â Threat Detection & Response",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@cdw.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T14:04:48.158Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+    "company": "CrowdStrike",
+    "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@crowdstrike.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T14:04:48.621Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-product-operations-manager-falcon-complete-remote-crowdstrike-1139274",
+    "company": "CrowdStrike",
+    "title": "Sr. Product Operations Manager, Falcon Complete (Remote)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@crowdstrike.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T14:04:48.987Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-people-operations-lead-highlevel-1139271",
+    "company": "HighLevel",
+    "title": "People Operations Lead",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@highlevel.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T14:04:49.435Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170172-solutions-architect-esp",
+    "company": "GitLab",
+    "title": "Solutions Architect - ESP",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T14:04:49.744Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170171-senior-solutions-architect-south-korea",
+    "company": "GitLab",
+    "title": "Senior Solutions Architect (South Korea)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T14:04:50.180Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170170-senior-data-scientist-ml-engineer",
+    "company": "Cloudbeds",
+    "title": "Senior Data Scientist / ML Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T14:04:50.658Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170167-senior-solutions-architect-japan-2",
+    "company": "GitLab",
+    "title": "Senior Solutions Architect (Japan)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T14:04:51.122Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170162-claims-experience-advocate-french-market-netherlands-or-france-remote-4",
+    "company": "Lemonade",
+    "title": "Claims Experience Advocate, French Market (Netherlands or France remote)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T14:04:51.635Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170152-product-support-engineer-uk-remote",
+    "company": "Formlabs",
+    "title": "Product Support Engineer - UK Remote",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T14:04:51.906Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170135-principal-software-architect-3",
+    "company": "Testlio",
+    "title": "Principal Software Architect",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-20T14:04:54.326Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170132-field-application-engineer-uk-remote",
+    "company": "Formlabs",
+    "title": "Field Application Engineer - UK Remote",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T14:04:54.613Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170128-head-of-ai-startups-emea",
+    "company": "Stripe",
+    "title": "Head of AI Startups, EMEA",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@stripe.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T14:04:54.963Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/levaris-capital/sales-manager-ma-remote-berlin-167055",
+    "company": "Levaris Capital",
+    "title": "Sales Manager M&A (m/w/d), remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T14:04:55.398Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/levaris-capital/werkstudent-sales-ma-remote-berlin-292797",
+    "company": "Levaris Capital",
+    "title": "Werkstudent Sales M&A (m/w/d), remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T14:04:55.878Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672",
+    "company": "gitlab",
+    "title": "Engineering Manager, SSCS: Supply Chain",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "email-failed",
+    "appliedAt": "2026-12-20T14:04:56.160Z"
   }
 ]
