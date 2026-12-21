@@ -28653,5 +28653,45 @@
     "recipientEmail": "careers@arbeitnow.com",
     "status": "email-failed",
     "appliedAt": "2026-12-20T23:04:31.584Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-regional-sales-manager-public-sector-qld-remote-aus-crowdstrike-1139303",
+    "company": "CrowdStrike",
+    "title": "Regional Sales Manager - Public Sector, QLD (Remote, AUS)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@crowdstrike.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-21T04:03:50.523Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297",
+    "company": "Feedzai",
+    "title": "Engineering Manager - Performance & Reliability",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@feedzai.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-21T04:03:50.960Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295",
+    "company": "GitLab",
+    "title": "Senior Engineering Manager, GitLab Delivery",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@gitlab.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-21T04:03:51.278Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
+    "company": "notara GmbH",
+    "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "email-failed",
+    "appliedAt": "2026-12-21T04:03:51.740Z"
   }
 ]
