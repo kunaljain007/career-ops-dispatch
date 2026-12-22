@@ -29053,5 +29053,135 @@
     "recipientEmail": "careers@arbeitnow.nl",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-12-22T03:01:18.609Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-cloud-incident-response-sr-consultant-remote-crowdstrike-1139356",
+    "company": "CrowdStrike",
+    "title": "Cloud Incident Response Sr. Consultant (Remote)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@crowdstrike.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-22T10:59:44.407Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170381-senior-machine-learning-engineer-pricing-customization",
+    "company": "Hopper",
+    "title": "Senior Machine Learning Engineer, Pricing & Customization",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-22T10:59:46.864Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170380-senior-technical-program-manager-2",
+    "company": "Astronomer",
+    "title": "Senior Technical Program Manager",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-22T10:59:51.394Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170379-principal-machine-learning-engineer-data-mining",
+    "company": "Motional",
+    "title": "Principal Machine Learning Engineer, Data Mining",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-22T10:59:55.528Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170378-engineering-manager-machine-learning-lidar-perception",
+    "company": "Torc Robotics",
+    "title": "Engineering Manager, Machine Learning – LiDAR Perception",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-22T10:59:58.225Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170377-principal-engineer-team-lead-simulation-infrastructure",
+    "company": "Motional",
+    "title": "Principal Engineer Team Lead, Simulation Infrastructure",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-22T11:00:01.579Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170376-technical-program-manager-9",
+    "company": "Domino Data Lab",
+    "title": "Technical Program Manager",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-22T11:00:06.020Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170374-principal-engineer-motion-planning",
+    "company": "Motional",
+    "title": "Principal Engineer Motion Planning",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-22T11:00:10.922Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170369-principal-engineer-autonomy-systems-engineering-odd-definition-risk",
+    "company": "Motional",
+    "title": "Principal Engineer, Autonomy Systems Engineering, ODD Definition & Risk",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-22T11:00:13.516Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170341-director-sales-strategy-operations",
+    "company": "Thumbtack",
+    "title": "Director, Sales Strategy & Operations",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-22T11:00:18.408Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170336-manager-commercial-strategy-partnership-operations",
+    "company": "Thumbtack",
+    "title": "Manager, Commercial Strategy (Partnership Operations)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-22T11:00:23.026Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/nerdly/senior-digital-marketing-consultant-seo-performance-marketing-remote-berlin-305796",
+    "company": "nerdly",
+    "title": "Senior Digital Marketing Consultant (m/w/d) | SEO & Performance Marketing | Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-22T11:00:26.172Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-principal-product-manager-ai-software-factory-154554",
+    "company": "gitlab",
+    "title": "Principal Product Manager, AI Software Factory",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-22T11:00:28.883Z"
   }
 ]
