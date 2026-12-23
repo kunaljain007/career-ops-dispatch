@@ -29593,5 +29593,95 @@
     "recipientEmail": "careers@jobicy.com",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-12-23T18:41:23.852Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
+    "company": "Broadcom",
+    "title": "Solutions Engineer Management (India, Bangalore, Remote)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@broadcom.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T23:39:14.715Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170923-meteorologist-wed-sun-6am-2pm-gmt-remote",
+    "company": "AlertMedia",
+    "title": "Meteorologist (Wed-Sun 6am-2pm GMT) Remote",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T23:39:16.184Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170920-senior-sales-executive-dublin-ca-or-usa-remote",
+    "company": "SavvyMoney",
+    "title": "Senior Sales Executive (Dublin, CA or USA Remote)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T23:39:20.084Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170889-partner-strategy-architect",
+    "company": "Amplitude",
+    "title": "Partner Strategy Architect",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T23:39:24.985Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-ai-engineer-berlin-184216",
+    "company": "Natuvion GmbH",
+    "title": "AI Engineer (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T23:39:26.984Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-59075",
+    "company": "MAIA",
+    "title": "(Senior) Product Engineer – AI (m/f/d) – Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T23:39:29.934Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-3009",
+    "company": "MAIA",
+    "title": "(Senior) Software Engineer – AI (m/f/d) – Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T23:39:33.523Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-29246",
+    "company": "MAIA",
+    "title": "(Senior) AI Engineer (m/f/d) – Remote",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T23:39:35.544Z"
+  },
+  {
+    "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/senior-customer-success-managerin-50-100-remote-freelance-zurich-220996",
+    "company": "Imnoo AG",
+    "title": "Senior Customer Success Manager*in (50-100%) Remote / Freelance",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.ch",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T23:39:37.128Z"
   }
 ]
