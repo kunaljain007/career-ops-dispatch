@@ -29363,5 +29363,35 @@
     "recipientEmail": "careers@reveleer.com",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-12-22T22:46:28.301Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-product-solutions-architect-events-management-veeva-systems-1139390",
+    "company": "Veeva Systems",
+    "title": "Product Solutions Architect - Events Management",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@veevasystems.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T03:06:02.200Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-incident-and-security-operations-lead-xsolla-1139389",
+    "company": "Xsolla",
+    "title": "Incident and Security Operations Lead",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@xsolla.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T03:06:04.458Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/ai-research-engineer-agentic-reinforcement-learning-100-remote-worldwide-united-kindom-200582",
+    "company": "Tether Operations Limited",
+    "title": "AI Research Engineer (Agentic Reinforcement Learning) - 100% Remote Worldwide",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T03:06:09.002Z"
   }
 ]
