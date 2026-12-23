@@ -29523,5 +29523,75 @@
     "recipientEmail": "careers@arbeitnow.fr",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-12-23T11:11:14.561Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-solutions-architect-israel-clickhouse-1139413",
+    "company": "ClickHouse",
+    "title": "Solutions Architect - Israel",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@clickhouse.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T18:41:10.432Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170878-senior-detection-response-engineer-secops-100-remote-within-spain",
+    "company": "Docplanner",
+    "title": "Senior Detection & Response Engineer (SecOps) (100% Remote within Spain)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T18:41:12.133Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170868-senior-detection-response-engineer-secops-100-remote-within-poland",
+    "company": "Docplanner",
+    "title": "Senior Detection & Response Engineer (SecOps) (100% Remote within Poland)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T18:41:14.629Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170854-senior-partner-architect-aws",
+    "company": "Neo4j",
+    "title": "Senior Partner Architect, AWS",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T18:41:17.139Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170843-director-of-product-clasp-student-finance",
+    "company": "Clasp",
+    "title": "Director of Product, Clasp Student Finance",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T18:41:19.003Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170839-machine-learning-engineer-phd-intern",
+    "company": "Instacart",
+    "title": "Machine Learning Engineer, PhD Intern",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T18:41:21.260Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/170829-systems-administrator-solutions-architect",
+    "company": "van den Boom &#038; Associates",
+    "title": "Systems Administrator / Solutions Architect",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-23T18:41:23.852Z"
   }
 ]
