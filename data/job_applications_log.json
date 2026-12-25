@@ -30213,5 +30213,105 @@
     "recipientEmail": "careers@jobicy.com",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-12-25T04:44:48.105Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+    "company": "Solvative",
+    "title": "AI/ML Engineer",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@solvative.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T11:56:45.506Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-incident-response-technical-program-manager-nvidia-1139506",
+    "company": "NVIDIA",
+    "title": "Senior Incident Response Technical Program Manager",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@nvidia.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T11:56:47.775Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-security-advisor-ii-falcon-complete-remote-crowdstrike-1139504",
+    "company": "CrowdStrike",
+    "title": "Security Advisor II, Falcon Complete (Remote)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@crowdstrike.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T11:56:52.192Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171460-senior-site-reliability-engineer-public-cloud",
+    "company": "Canonical",
+    "title": "Senior Site Reliability Engineer - Public Cloud",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T11:56:55.876Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171455-engineering-manager-distributed-systems-python-go-2",
+    "company": "Canonical",
+    "title": "Engineering Manager - Distributed Systems, Python / Go",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T11:56:58.429Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171454-engineering-manager-commercial-systems-2",
+    "company": "Canonical",
+    "title": "Engineering Manager, Commercial Systems",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T11:57:03.032Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171453-product-readiness-manager-remote-eligible-in-bulgaria-2",
+    "company": "Smartsheet",
+    "title": "Product Readiness Manager (Remote eligible in Bulgaria)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T11:57:06.933Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171452-engineering-manager-ceph-distributed-storage-3",
+    "company": "Canonical",
+    "title": "Engineering Manager- Ceph & Distributed Storage",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T11:57:10.578Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171425-talent-acquisition-partner-4",
+    "company": "BJAK",
+    "title": "Talent Acquisition Partner",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T11:57:13.099Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171397-gsi-partner-sales-engineer-amer",
+    "company": "Chainguard",
+    "title": "GSI Partner Sales Engineer - AMER",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T11:57:17.572Z"
   }
 ]
