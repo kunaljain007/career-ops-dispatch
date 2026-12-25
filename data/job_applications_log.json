@@ -30173,5 +30173,45 @@
     "recipientEmail": "careers@jobicy.com",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-12-24T23:55:19.108Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492",
+    "company": "Lattice",
+    "title": "Head of Product Marketing",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@lattice.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T04:44:41.965Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171299-senior-staff-engineer-ios-2",
+    "company": "AlphaSense",
+    "title": "Senior Staff Engineer, iOS",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T04:44:43.743Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171295-principal-product-manager-hts-api-marketplace-2",
+    "company": "Hopper",
+    "title": "Principal Product Manager, HTS API Marketplace",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T04:44:45.730Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171294-senior-staff-engineer-android-2",
+    "company": "AlphaSense",
+    "title": "Senior Staff Engineer, Android",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T04:44:48.105Z"
   }
 ]
