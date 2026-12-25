@@ -30433,5 +30433,65 @@
     "recipientEmail": "careers@jobicy.com",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-12-25T18:29:08.229Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171614-founding-engineer-2",
+    "company": "Atomic",
+    "title": "Founding Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T23:17:58.255Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171612-clinical-operations-lead-3",
+    "company": "Alimentiv",
+    "title": "Clinical Operations Lead",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T23:18:00.453Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171596-sales-channel-regional-partners-pacific-northwest",
+    "company": "Meter",
+    "title": "Sales, Channel - Regional Partners (Pacific Northwest)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T23:18:04.853Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171576-editorial-partnerships-lead",
+    "company": "Nebius",
+    "title": "Editorial Partnerships Lead",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T23:18:09.418Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171575-senior-engineering-manager-5",
+    "company": "Monzo",
+    "title": "Senior Engineering Manager",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T23:18:12.104Z"
+  },
+  {
+    "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/devops-engineer-w-m-remote-134332",
+    "company": "Pennylane SAS",
+    "title": "DevOps Engineer W/M (remote) 🇪🇺",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.fr",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-25T23:18:16.189Z"
   }
 ]
