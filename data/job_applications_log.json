@@ -30493,5 +30493,45 @@
     "recipientEmail": "careers@arbeitnow.fr",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-12-25T23:18:16.189Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527",
+    "company": "CrowdStrike",
+    "title": "Platform Professional Services Architect (Remote, MEX)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@crowdstrike.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-26T04:41:25.373Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-subcontractor-manager-incident-response-services-remote-crowdstrike-1139525",
+    "company": "CrowdStrike",
+    "title": "Subcontractor Manager - Incident Response Services (Remote)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@crowdstrike.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-26T04:41:27.239Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-trigger-and-catalogue-gitlab-1139521",
+    "company": "GitLab",
+    "title": "Engineering Manager, Trigger and Catalogue",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@gitlab.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-26T04:41:30.962Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/171668-principal-software-engineer-4",
+    "company": "BJAK",
+    "title": "Principal Software Engineer",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-26T04:41:32.618Z"
   }
 ]
