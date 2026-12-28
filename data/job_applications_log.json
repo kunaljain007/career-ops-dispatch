@@ -31213,5 +31213,65 @@
     "recipientEmail": "careers@arbeitnow.ch",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-12-27T20:22:48.038Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/172282-head-of-machine-learning",
+    "company": "Playlab",
+    "title": "Head of Machine Learning",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-28T00:36:04.363Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/172240-principal-technical-lead-manager-ai-data-applications",
+    "company": "Motional",
+    "title": "Principal Technical Lead Manager - AI Data Applications",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-28T00:36:05.879Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/172236-vice-president-storytelling-communications-2",
+    "company": "6sense",
+    "title": "Vice President, Storytelling & Communications",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-28T00:36:08.090Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/172235-principal-software-engineer-team-lead-perception-platforms",
+    "company": "Motional",
+    "title": "Principal Software Engineer, Team Lead - Perception Platforms",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-28T00:36:11.001Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-forward-deployed-engineer-118664",
+    "company": "Camunda",
+    "title": "Senior Forward Deployed Engineer",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-28T00:36:12.769Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/npv/remote-middle-senior-staff-site-reliability-engineer-k8s-46387",
+    "company": "Npv",
+    "title": "Middle/Senior/Staff Site Reliability Engineer (K8s)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-28T00:36:15.023Z"
   }
 ]
