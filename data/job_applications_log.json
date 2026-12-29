@@ -31703,5 +31703,85 @@
     "recipientEmail": "careers@jobicy.com",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-12-29T10:28:00.311Z"
+  },
+  {
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+    "company": "PDI Technologies",
+    "title": "Senior Director of Engineering, Security Solutions (AI-First)",
+    "platform": "remoteok",
+    "source": "RemoteOK API",
+    "recipientEmail": "careers@pditechnologies.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-29T18:30:44.795Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173144-staff-software-engineer-backend-identity-international",
+    "company": "Affirm",
+    "title": "Staff Software Engineer, Backend (Identity International)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-29T18:30:46.317Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173142-staff-machine-learning-engineer-credit-international-ml",
+    "company": "Affirm",
+    "title": "Staff Machine Learning Engineer (Credit International ML)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-29T18:30:48.889Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173140-senior-platform-security-engineer-100-remote-within-poland",
+    "company": "Docplanner",
+    "title": "Senior Platform Security Engineer (100% Remote within Poland)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-29T18:30:51.446Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173139-senior-product-designer-100-remote-within-spain",
+    "company": "Docplanner",
+    "title": "Senior Product Designer (100% Remote within Spain)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-29T18:30:53.175Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173111-security-engineering-manager-2",
+    "company": "SkySlope",
+    "title": "Security Engineering Manager",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-29T18:30:55.661Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173094-partner-solutions-architect",
+    "company": "Nebius",
+    "title": "Partner Solutions Architect",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-29T18:30:57.885Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/indiekidz-gmbh/unpaid-internship-ai-stable-diffusion-generative-ai-image-generation-berlin-291649",
+    "company": "IndieKidz GmbH",
+    "title": "Unpaid Internship- AI-Stable diffusion & Generative AI Image generation",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-29T18:31:00.137Z"
   }
 ]
