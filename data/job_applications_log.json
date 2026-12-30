@@ -31983,5 +31983,75 @@
     "recipientEmail": "careers@jobicy.com",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-12-30T07:38:25.106Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173474-senior-site-reliability-engineer-devtools",
+    "company": "Nebius",
+    "title": "Senior Site Reliability Engineer (DevTools)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-30T15:47:04.004Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173473-senior-ml-engineer-agentic-search",
+    "company": "Nebius",
+    "title": "Senior ML Engineer (Agentic Search)",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-30T15:47:08.422Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173472-senior-machine-learning-engineer-llm-inference-optimization",
+    "company": "Nebius",
+    "title": "Senior Machine Learning Engineer, LLM Inference Optimization",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-30T15:47:13.271Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173453-head-of-data-feeds-2",
+    "company": "YipitData",
+    "title": "Head of Data Feeds",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-30T15:47:16.228Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173419-support-operations-lead",
+    "company": "Zip",
+    "title": "Support Operations Lead",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-30T15:47:18.670Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173415-partner-lead-experience-2",
+    "company": "Welo Global",
+    "title": "Partner Lead Experience",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-30T15:47:21.392Z"
+  },
+  {
+    "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/forward-deployed-ai-engineer-berlin-235448",
+    "company": "ANGEHEUERT GmbH Personalberatung",
+    "title": "Forward Deployed AI Engineer (m/w/d)",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-30T15:47:25.959Z"
   }
 ]
