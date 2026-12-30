@@ -31783,5 +31783,55 @@
     "recipientEmail": "careers@arbeitnow.com",
     "status": "100% Submitted via Direct Executive Email",
     "appliedAt": "2026-12-29T18:31:00.137Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173231-senior-strategic-partnership-manager",
+    "company": "Axiom",
+    "title": "Senior Strategic Partnership Manager",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-30T00:06:54.468Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173228-strategic-channel-manager-france-remote",
+    "company": "Grafana Labs",
+    "title": "Strategic Channel Manager | France | Remote",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-30T00:06:56.052Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173193-senior-machine-learning-engineer-i-ii-2",
+    "company": "Signifyd",
+    "title": "Senior Machine Learning Engineer I // II",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-30T00:06:58.912Z"
+  },
+  {
+    "url": "https://jobicy.com/jobs/173187-director-partnerships",
+    "company": "CentralReach",
+    "title": "Director, Partnerships",
+    "platform": "jobicy",
+    "source": "Jobicy Global Remote API",
+    "recipientEmail": "careers@jobicy.com",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-30T00:07:01.318Z"
+  },
+  {
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/purestorage/remote-systems-engineering-manager-uk-government-and-public-sector-443736",
+    "company": "purestorage",
+    "title": "Systems Engineering Manager, UK Government and Public Sector.",
+    "platform": "arbeitnow",
+    "source": "Arbeitnow API",
+    "recipientEmail": "careers@arbeitnow.co.uk",
+    "status": "100% Submitted via Direct Executive Email",
+    "appliedAt": "2026-12-30T00:07:03.079Z"
   }
 ]
