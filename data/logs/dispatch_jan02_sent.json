@@ -1,0 +1,1922 @@
+[
+  {
+    "to": "azizi@realestate.com",
+    "from": "founder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T02:48:01.692012",
+    "status": "SENT"
+  },
+  {
+    "to": "azim.premji@wipro.comnext-gen",
+    "from": "git.kumarpalporwal98@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T02:49:45.964937",
+    "status": "SENT"
+  },
+  {
+    "to": "av.luxembourg@cfl.lu",
+    "from": "cofounder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T02:51:27.059200",
+    "status": "SENT"
+  },
+  {
+    "to": "avolozh@searchengine.com",
+    "from": "team.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T02:53:17.084464",
+    "status": "SENT"
+  },
+  {
+    "to": "john_james@vanguard.com",
+    "from": "marketing.heatbolt@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T02:54:35.973040",
+    "status": "SENT"
+  },
+  {
+    "to": "osamumogi@kikkoman.co.jp",
+    "from": "founder.parshwapower@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T02:55:56.357188",
+    "status": "SENT"
+  },
+  {
+    "to": "b.arnault@lvmh.com",
+    "from": "cofounder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T02:57:07.505428",
+    "status": "SENT"
+  },
+  {
+    "to": "ms@jmsmucker.com",
+    "from": "cofounder1.parshwapower@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T02:58:55.053148",
+    "status": "SENT"
+  },
+  {
+    "to": "aurelio_macaraeg@viarail.ca",
+    "from": "techhp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:00:22.964330",
+    "status": "SENT"
+  },
+  {
+    "to": "aurenh@gmail.com",
+    "from": "techxp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:01:50.771777",
+    "status": "SENT"
+  },
+  {
+    "to": "imre@abc.xyz",
+    "from": "kumarpalporwal8@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T03:03:39.345349",
+    "status": "SENT"
+  },
+  {
+    "to": "suresh.ramachandran@groupmeeran.com",
+    "from": "superreachconsultant@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T03:04:58.683796",
+    "status": "SENT"
+  },
+  {
+    "to": "aydin@media.com",
+    "from": "trillionmemberclub@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:06:37.129455",
+    "status": "SENT"
+  },
+  {
+    "to": "ava.rainey@troweprice.com",
+    "from": "jainakshita876@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:08:14.666940",
+    "status": "SENT"
+  },
+  {
+    "to": "avnhelpline@nic.in",
+    "from": "hydronext6@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:09:58.130963",
+    "status": "SENT"
+  },
+  {
+    "to": "ausmanov@steel.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:11:41.565233",
+    "status": "SENT"
+  },
+  {
+    "to": "gaurav.bajaj@alfuttaim.com",
+    "from": "founder.heatbolt@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T03:13:31.062934",
+    "status": "SENT"
+  },
+  {
+    "to": "avijit.goel@trmg.in",
+    "from": "git.kumarpalporwal98@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:14:46.499223",
+    "status": "SENT"
+  },
+  {
+    "to": "awalton@walmart.com",
+    "from": "cofounder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:16:39.307951",
+    "status": "SENT"
+  },
+  {
+    "to": "avinash.singh@letsventure.com",
+    "from": "team.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:17:58.818720",
+    "status": "SENT"
+  },
+  {
+    "to": "o.mogi@kikkoman.co.jp",
+    "from": "marketing.heatbolt@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T03:19:09.344393",
+    "status": "SENT"
+  },
+  {
+    "to": "awood@roku.com",
+    "from": "founder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:20:32.185943",
+    "status": "SENT"
+  },
+  {
+    "to": "erik_fyrwald@iff.com",
+    "from": "cofounder.parshwapower@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T03:21:43.907875",
+    "status": "SENT"
+  },
+  {
+    "to": "avinash.kr67@gov.in",
+    "from": "cofounder1.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:22:55.890206",
+    "status": "SENT"
+  },
+  {
+    "to": "ayasmine@theemiratesgroup.com",
+    "from": "techhp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:24:22.950148",
+    "status": "SENT"
+  },
+  {
+    "to": "aviram@automotivetechnology.com",
+    "from": "techxp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:26:06.183283",
+    "status": "SENT"
+  },
+  {
+    "to": "aviral@venturehighway.vc",
+    "from": "kumarpalporwal8@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:27:42.720713",
+    "status": "SENT"
+  },
+  {
+    "to": "t.chansiri@thaiunion.com",
+    "from": "superreachconsultant@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T03:28:49.044105",
+    "status": "SENT"
+  },
+  {
+    "to": "austing.kelly@endeavorco.com",
+    "from": "trillionmemberclub@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:30:00.210497",
+    "status": "SENT"
+  },
+  {
+    "to": "avp@bvp.com",
+    "from": "jainakshita876@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:31:24.644511",
+    "status": "SENT"
+  },
+  {
+    "to": "azmanh@banking.com",
+    "from": "hydronext6@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:32:36.458393",
+    "status": "SENT"
+  },
+  {
+    "to": "lrendle@clorox.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T03:33:54.126305",
+    "status": "SENT"
+  },
+  {
+    "to": "ayana@urbanoceanlab.org",
+    "from": "founder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:35:38.070240",
+    "status": "SENT"
+  },
+  {
+    "to": "aurelien.jolly@saputo.com",
+    "from": "git.kumarpalporwal98@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:37:02.812553",
+    "status": "SENT"
+  },
+  {
+    "to": "av.gawai@nic.in",
+    "from": "cofounder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:38:50.121238",
+    "status": "SENT"
+  },
+  {
+    "to": "awin.sirait@mayora.co.id",
+    "from": "team.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:40:26.690759",
+    "status": "SENT"
+  },
+  {
+    "to": "ayal.somech@boeing.com",
+    "from": "marketing.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:42:13.881803",
+    "status": "SENT"
+  },
+  {
+    "to": "b.bawri@pharmaceuticals.com",
+    "from": "founder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:43:55.391809",
+    "status": "SENT"
+  },
+  {
+    "to": "awertheimer@chanel.com",
+    "from": "cofounder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:45:27.702302",
+    "status": "SENT"
+  },
+  {
+    "to": "perfetti.egidio@perfettivanmelle.com",
+    "from": "cofounder1.parshwapower@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2027-01-02T03:46:53.759494",
+    "status": "SENT"
+  },
+  {
+    "to": "customer.support@jakson.com",
+    "from": "techhp.kunaljain@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T03:48:33.497234",
+    "status": "SENT"
+  },
+  {
+    "to": "avram@manchester.com",
+    "from": "techxp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:50:03.540018",
+    "status": "SENT"
+  },
+  {
+    "to": "atsushi_katsuki@asahigroup-holdings.com",
+    "from": "kumarpalporwal8@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T03:51:55.842145",
+    "status": "SENT"
+  },
+  {
+    "to": "noel_wallace@colpal.com",
+    "from": "superreachconsultant@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T03:53:23.681864",
+    "status": "SENT"
+  },
+  {
+    "to": "b.ashkenazy@realestate.com",
+    "from": "trillionmemberclub@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:55:02.266433",
+    "status": "SENT"
+  },
+  {
+    "to": "awotona@software.com",
+    "from": "jainakshita876@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:56:41.359306",
+    "status": "SENT"
+  },
+  {
+    "to": "azadeh@splendidspoon.com",
+    "from": "hydronext6@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T03:58:05.585428",
+    "status": "SENT"
+  },
+  {
+    "to": "e.fyrwald@iff.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T03:59:47.212774",
+    "status": "SENT"
+  },
+  {
+    "to": "azra.ferizovic@zfbh.ba",
+    "from": "founder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:01:01.057866",
+    "status": "SENT"
+  },
+  {
+    "to": "avdi.kamerolli@rks-gov.net",
+    "from": "git.kumarpalporwal98@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:02:36.156549",
+    "status": "SENT"
+  },
+  {
+    "to": "avramg@manchester.com",
+    "from": "cofounder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:03:46.405186",
+    "status": "SENT"
+  },
+  {
+    "to": "azimp@softwareservices.com",
+    "from": "team.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:05:02.706840",
+    "status": "SENT"
+  },
+  {
+    "to": "awilson@retailing.com",
+    "from": "marketing.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:06:53.221625",
+    "status": "SENT"
+  },
+  {
+    "to": "ayfc@fakhro.com",
+    "from": "founder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:08:03.087621",
+    "status": "SENT"
+  },
+  {
+    "to": "ausra.vaitkeviciute@kam.lt",
+    "from": "cofounder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:09:51.489594",
+    "status": "SENT"
+  },
+  {
+    "to": "awata@restaurants.com",
+    "from": "cofounder1.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:11:24.816503",
+    "status": "SENT"
+  },
+  {
+    "to": "auren@safegraph.com",
+    "from": "techhp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:12:59.739075",
+    "status": "SENT"
+  },
+  {
+    "to": "jagrithi_kumari@atherenergy.com",
+    "from": "techxp.kunaljain@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T04:14:33.867546",
+    "status": "SENT"
+  },
+  {
+    "to": "ayush@yellowdiamond.in",
+    "from": "kumarpalporwal8@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:16:08.594767",
+    "status": "SENT"
+  },
+  {
+    "to": "info@dhi.bt",
+    "from": "superreachconsultant@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2027-01-02T04:17:57.529275",
+    "status": "SENT"
+  },
+  {
+    "to": "ann.mcgill@chicagobooth.edu",
+    "from": "trillionmemberclub@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2027-01-02T04:19:23.136745",
+    "status": "SENT"
+  },
+  {
+    "to": "aziz.akhannouch@petroleumdiversified.com",
+    "from": "jainakshita876@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:20:52.012594",
+    "status": "SENT"
+  },
+  {
+    "to": "awang@intel.com",
+    "from": "hydronext6@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:22:25.683549",
+    "status": "SENT"
+  },
+  {
+    "to": "investorrelations@estee.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2027-01-02T04:23:45.983894",
+    "status": "SENT"
+  },
+  {
+    "to": "avinash@dextercapital.in",
+    "from": "founder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:24:56.838549",
+    "status": "SENT"
+  },
+  {
+    "to": "ayse.ilik@mondigroup.com",
+    "from": "git.kumarpalporwal98@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:26:38.355849",
+    "status": "SENT"
+  },
+  {
+    "to": "austencargill@cargill.com",
+    "from": "cofounder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:28:27.248976",
+    "status": "SENT"
+  },
+  {
+    "to": "avalle@shoes.com",
+    "from": "team.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:29:42.431502",
+    "status": "SENT"
+  },
+  {
+    "to": "avila.vargas@eb.mil.br",
+    "from": "marketing.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:30:57.768974",
+    "status": "SENT"
+  },
+  {
+    "to": "avnish.chhabria@gmail.com",
+    "from": "founder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:32:42.352505",
+    "status": "SENT"
+  },
+  {
+    "to": "austin@retail.com",
+    "from": "cofounder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:34:31.892676",
+    "status": "SENT"
+  },
+  {
+    "to": "azilah.baker@fidelity.com",
+    "from": "cofounder1.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:36:19.284210",
+    "status": "SENT"
+  },
+  {
+    "to": "averil.jbonnette@govt.lc",
+    "from": "techhp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:37:26.102634",
+    "status": "SENT"
+  },
+  {
+    "to": "auste.striaukiene@kam.lt",
+    "from": "techxp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:39:03.131555",
+    "status": "SENT"
+  },
+  {
+    "to": "jon_moeller@pg.com",
+    "from": "kumarpalporwal8@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2027-01-02T04:40:55.580038",
+    "status": "SENT"
+  },
+  {
+    "to": "auto@abc.xyz",
+    "from": "superreachconsultant@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:42:39.008710",
+    "status": "SENT"
+  },
+  {
+    "to": "avp@bvp.combessemer",
+    "from": "trillionmemberclub@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:44:11.028725",
+    "status": "SENT"
+  },
+  {
+    "to": "noel.wallace@colpal.com",
+    "from": "jainakshita876@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T04:45:24.005091",
+    "status": "SENT"
+  },
+  {
+    "to": "automotive.division@hugginsgrenada.com",
+    "from": "hydronext6@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:47:11.251574",
+    "status": "SENT"
+  },
+  {
+    "to": "awards@defence.govt.nz",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:48:22.089328",
+    "status": "SENT"
+  },
+  {
+    "to": "carlos.abramsrivera@kraftheinz.com",
+    "from": "founder.heatbolt@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T04:49:48.272097",
+    "status": "SENT"
+  },
+  {
+    "to": "avasquezg@armada.cl",
+    "from": "git.kumarpalporwal98@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:51:06.953843",
+    "status": "SENT"
+  },
+  {
+    "to": "azrieli@realestate.com",
+    "from": "cofounder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:52:28.961410",
+    "status": "SENT"
+  },
+  {
+    "to": "aymen.faidi@alfaisalholding.com",
+    "from": "team.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:54:16.398151",
+    "status": "SENT"
+  },
+  {
+    "to": "j.aarup-andersen@carlsberggroup.com",
+    "from": "marketing.heatbolt@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2027-01-02T04:55:32.247626",
+    "status": "SENT"
+  },
+  {
+    "to": "aviel.schory@www.idf.il",
+    "from": "founder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:56:56.192803",
+    "status": "SENT"
+  },
+  {
+    "to": "ayala.jefferson@eb.mil.br",
+    "from": "cofounder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:58:16.005028",
+    "status": "SENT"
+  },
+  {
+    "to": "awyss@medicalequipment.com",
+    "from": "cofounder1.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T04:59:49.206185",
+    "status": "SENT"
+  },
+  {
+    "to": "fabio@pilgrims.com",
+    "from": "techhp.kunaljain@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2027-01-02T05:00:59.892992",
+    "status": "SENT"
+  },
+  {
+    "to": "ayush@sparkcapital.in",
+    "from": "techxp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:02:09.947994",
+    "status": "SENT"
+  },
+  {
+    "to": "aydind@media.com",
+    "from": "kumarpalporwal8@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:03:49.795184",
+    "status": "SENT"
+  },
+  {
+    "to": "avalderrama@dso.ae",
+    "from": "superreachconsultant@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:05:20.824373",
+    "status": "SENT"
+  },
+  {
+    "to": "azmi.fuadi@indonesiadefenceservices.com",
+    "from": "trillionmemberclub@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:07:02.341299",
+    "status": "SENT"
+  },
+  {
+    "to": "mubarak.ali@olympicbd.com",
+    "from": "jainakshita876@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T05:08:50.227589",
+    "status": "SENT"
+  },
+  {
+    "to": "australia@oetker.com",
+    "from": "hydronext6@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:10:22.103954",
+    "status": "SENT"
+  },
+  {
+    "to": "aydindogan@media.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:11:41.992021",
+    "status": "SENT"
+  },
+  {
+    "to": "azavoral@ecommerce.com",
+    "from": "founder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:13:00.972115",
+    "status": "SENT"
+  },
+  {
+    "to": "marksmucker@jmsmucker.com",
+    "from": "git.kumarpalporwal98@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2027-01-02T05:14:07.374022",
+    "status": "SENT"
+  },
+  {
+    "to": "avnisha@zubaircorp.com",
+    "from": "cofounder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:15:53.451278",
+    "status": "SENT"
+  },
+  {
+    "to": "awheeler@clairfield.com",
+    "from": "team.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:17:18.085801",
+    "status": "SENT"
+  },
+  {
+    "to": "av@generalcatalyst.com",
+    "from": "marketing.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:18:28.282820",
+    "status": "SENT"
+  },
+  {
+    "to": "avram_glazer@manchester.com",
+    "from": "founder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:20:05.980068",
+    "status": "SENT"
+  },
+  {
+    "to": "aziza@petroleumdiversified.com",
+    "from": "cofounder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:21:43.299834",
+    "status": "SENT"
+  },
+  {
+    "to": "avara@pipelines.com",
+    "from": "cofounder1.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:22:51.318531",
+    "status": "SENT"
+  },
+  {
+    "to": "wardell@socialcapital.com",
+    "from": "techhp.kunaljain@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T05:24:04.305883",
+    "status": "SENT"
+  },
+  {
+    "to": "b.alfond@shoes.com",
+    "from": "techxp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:25:13.987492",
+    "status": "SENT"
+  },
+  {
+    "to": "aviessmann@heating.com",
+    "from": "kumarpalporwal8@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:26:37.586084",
+    "status": "SENT"
+  },
+  {
+    "to": "avi@entreecap.comsaul",
+    "from": "superreachconsultant@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:28:21.180585",
+    "status": "SENT"
+  },
+  {
+    "to": "avnish@z47.com76orios",
+    "from": "trillionmemberclub@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:29:28.047731",
+    "status": "SENT"
+  },
+  {
+    "to": "axelo@candy.com",
+    "from": "jainakshita876@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:30:47.133827",
+    "status": "SENT"
+  },
+  {
+    "to": "ayla.ysebaert@greenyard.group",
+    "from": "hydronext6@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:32:08.720194",
+    "status": "SENT"
+  },
+  {
+    "to": "aymanh@constructioninvestments.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:33:31.407410",
+    "status": "SENT"
+  },
+  {
+    "to": "avnish@z47.vc",
+    "from": "founder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:34:47.559353",
+    "status": "SENT"
+  },
+  {
+    "to": "autodeliver@mil.gr",
+    "from": "git.kumarpalporwal98@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:36:29.728395",
+    "status": "SENT"
+  },
+  {
+    "to": "ayman_hariri@constructioninvestments.com",
+    "from": "cofounder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:38:02.015417",
+    "status": "SENT"
+  },
+  {
+    "to": "axel.adida@beiersdorf.com",
+    "from": "team.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:39:52.471787",
+    "status": "SENT"
+  },
+  {
+    "to": "parag.bhattacharyya@rebelfoods.com",
+    "from": "marketing.heatbolt@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T05:41:22.998741",
+    "status": "SENT"
+  },
+  {
+    "to": "azizakhannouch@petroleumdiversified.com",
+    "from": "founder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:42:57.707996",
+    "status": "SENT"
+  },
+  {
+    "to": "axel@candy.com",
+    "from": "cofounder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:44:14.462004",
+    "status": "SENT"
+  },
+  {
+    "to": "baspland@whatsapp.com",
+    "from": "cofounder1.parshwapower@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T05:45:45.168572",
+    "status": "SENT"
+  },
+  {
+    "to": "avnish@z47.vcz47",
+    "from": "techhp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:47:22.335419",
+    "status": "SENT"
+  },
+  {
+    "to": "contact@prasuma.com",
+    "from": "techxp.kunaljain@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T05:49:14.821869",
+    "status": "SENT"
+  },
+  {
+    "to": "ayman.salah@ali-sons.com",
+    "from": "kumarpalporwal8@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:51:03.874704",
+    "status": "SENT"
+  },
+  {
+    "to": "jm@pg.com",
+    "from": "superreachconsultant@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2027-01-02T05:52:33.356693",
+    "status": "SENT"
+  },
+  {
+    "to": "bfoley@mccormick.com",
+    "from": "trillionmemberclub@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T05:54:19.886189",
+    "status": "SENT"
+  },
+  {
+    "to": "azucker@chemicals.com",
+    "from": "jainakshita876@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:56:09.211747",
+    "status": "SENT"
+  },
+  {
+    "to": "avdolyan@oilmining.com",
+    "from": "hydronext6@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:58:00.680407",
+    "status": "SENT"
+  },
+  {
+    "to": "ayabuhatab@moccae.gov.ae",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T05:59:38.616949",
+    "status": "SENT"
+  },
+  {
+    "to": "averde@veestro.com",
+    "from": "founder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:00:49.656569",
+    "status": "SENT"
+  },
+  {
+    "to": "quality@strides.com",
+    "from": "git.kumarpalporwal98@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2027-01-02T06:02:35.884246",
+    "status": "SENT"
+  },
+  {
+    "to": "avlok.kohli@gmail.com",
+    "from": "cofounder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:04:19.044895",
+    "status": "SENT"
+  },
+  {
+    "to": "info@olympicbd.com",
+    "from": "team.heatbolt@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2027-01-02T06:05:53.310032",
+    "status": "SENT"
+  },
+  {
+    "to": "auvarshave@mod.gov.al",
+    "from": "marketing.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:07:20.509763",
+    "status": "SENT"
+  },
+  {
+    "to": "azam514h@gmail.com",
+    "from": "founder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:08:52.673152",
+    "status": "SENT"
+  },
+  {
+    "to": "b.bansal@flipkart.com",
+    "from": "cofounder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:10:39.244641",
+    "status": "SENT"
+  },
+  {
+    "to": "b.berlusconi@media.com",
+    "from": "cofounder1.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:11:57.657904",
+    "status": "SENT"
+  },
+  {
+    "to": "b-vera.markova@cd.cz",
+    "from": "techhp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:13:18.584518",
+    "status": "SENT"
+  },
+  {
+    "to": "avaupel@hormel.com",
+    "from": "techxp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:14:32.239615",
+    "status": "SENT"
+  },
+  {
+    "to": "avdeev@bankingdevelopment.com",
+    "from": "kumarpalporwal8@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:16:11.869971",
+    "status": "SENT"
+  },
+  {
+    "to": "aviationgreen@shell.com",
+    "from": "superreachconsultant@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:17:19.375244",
+    "status": "SENT"
+  },
+  {
+    "to": "auret@equitableimpact.org",
+    "from": "trillionmemberclub@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:18:38.082564",
+    "status": "SENT"
+  },
+  {
+    "to": "avlok@angellist.com",
+    "from": "jainakshita876@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:19:49.360133",
+    "status": "SENT"
+  },
+  {
+    "to": "b.ando@mavcsoport.hu",
+    "from": "hydronext6@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:21:20.969353",
+    "status": "SENT"
+  },
+  {
+    "to": "aziz@petroleumdiversified.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:22:41.478097",
+    "status": "SENT"
+  },
+  {
+    "to": "ayudanteadministrativo@mide.gob.do",
+    "from": "founder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:23:50.659189",
+    "status": "SENT"
+  },
+  {
+    "to": "avnish@z47.vcmanaging",
+    "from": "git.kumarpalporwal98@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:25:09.774814",
+    "status": "SENT"
+  },
+  {
+    "to": "pitch@8xventures.co",
+    "from": "cofounder.heatbolt@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2027-01-02T06:26:46.928198",
+    "status": "SENT"
+  },
+  {
+    "to": "avinash@kalaari.com",
+    "from": "team.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:28:30.242631",
+    "status": "SENT"
+  },
+  {
+    "to": "aydinlar@hospitals.com",
+    "from": "marketing.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:30:03.696348",
+    "status": "SENT"
+  },
+  {
+    "to": "avilash@whitemagicadventure.com",
+    "from": "founder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:31:15.291706",
+    "status": "SENT"
+  },
+  {
+    "to": "azim.premji@wipro.comnext",
+    "from": "cofounder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:32:31.960215",
+    "status": "SENT"
+  },
+  {
+    "to": "awong@electronics.com",
+    "from": "cofounder1.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:33:55.091714",
+    "status": "SENT"
+  },
+  {
+    "to": "investor.relations@danone.com",
+    "from": "techhp.kunaljain@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T06:35:10.762373",
+    "status": "SENT"
+  },
+  {
+    "to": "averevskyi@agriculture.com",
+    "from": "techxp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:36:51.551724",
+    "status": "SENT"
+  },
+  {
+    "to": "ayudantepersonal@mide.gob.do",
+    "from": "kumarpalporwal8@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:38:08.310099",
+    "status": "SENT"
+  },
+  {
+    "to": "aydin_dogan@media.com",
+    "from": "superreachconsultant@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:39:52.445552",
+    "status": "SENT"
+  },
+  {
+    "to": "b.austin@hearingaids.com",
+    "from": "trillionmemberclub@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:41:36.912680",
+    "status": "SENT"
+  },
+  {
+    "to": "azim.premji@wipro.com",
+    "from": "jainakshita876@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:42:56.659100",
+    "status": "SENT"
+  },
+  {
+    "to": "austin@hearingaids.com",
+    "from": "hydronext6@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:44:09.197877",
+    "status": "SENT"
+  },
+  {
+    "to": "b.acton@sap.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:45:47.457288",
+    "status": "SENT"
+  },
+  {
+    "to": "avinash_ramanathan@kalaari.com",
+    "from": "founder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:47:16.022357",
+    "status": "SENT"
+  },
+  {
+    "to": "donnieking@tyson.com",
+    "from": "git.kumarpalporwal98@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T06:48:23.102722",
+    "status": "SENT"
+  },
+  {
+    "to": "alliances@shimlared.com",
+    "from": "cofounder.heatbolt@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T06:49:32.597502",
+    "status": "SENT"
+  },
+  {
+    "to": "b.bentley@software.com",
+    "from": "team.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:51:22.807701",
+    "status": "SENT"
+  },
+  {
+    "to": "aviy@by-ikea.co.il",
+    "from": "marketing.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:52:51.789720",
+    "status": "SENT"
+  },
+  {
+    "to": "aviationbiofuels@amazon.com",
+    "from": "founder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:54:33.904475",
+    "status": "SENT"
+  },
+  {
+    "to": "avaai@ecarruthers.com",
+    "from": "cofounder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:56:15.640296",
+    "status": "SENT"
+  },
+  {
+    "to": "ir@tyson.com",
+    "from": "cofounder1.parshwapower@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2027-01-02T06:58:03.298704",
+    "status": "SENT"
+  },
+  {
+    "to": "azeem@weforum.org",
+    "from": "techhp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T06:59:52.427130",
+    "status": "SENT"
+  },
+  {
+    "to": "ay.bfim52@armada.mil.co",
+    "from": "techxp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:01:38.234928",
+    "status": "SENT"
+  },
+  {
+    "to": "ayla.ziz@danone.com",
+    "from": "kumarpalporwal8@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:02:50.306041",
+    "status": "SENT"
+  },
+  {
+    "to": "aurelio.mante@nestle.com",
+    "from": "superreachconsultant@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:04:30.377455",
+    "status": "SENT"
+  },
+  {
+    "to": "nakamura.shig@ajinomoto.com",
+    "from": "trillionmemberclub@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2027-01-02T07:06:09.932245",
+    "status": "SENT"
+  },
+  {
+    "to": "azekelman@steel.com",
+    "from": "jainakshita876@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:07:57.958749",
+    "status": "SENT"
+  },
+  {
+    "to": "azi.pka@mod.gov.my",
+    "from": "hydronext6@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:09:31.817793",
+    "status": "SENT"
+  },
+  {
+    "to": "aymanhariri@constructioninvestments.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:10:52.895999",
+    "status": "SENT"
+  },
+  {
+    "to": "austenc@cargill.com",
+    "from": "founder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:12:44.823497",
+    "status": "SENT"
+  },
+  {
+    "to": "fernando_fernandez@unilever.com",
+    "from": "git.kumarpalporwal98@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T07:14:21.044426",
+    "status": "SENT"
+  },
+  {
+    "to": "awmartin@calpoly.edu",
+    "from": "cofounder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:15:33.214212",
+    "status": "SENT"
+  },
+  {
+    "to": "avis@alghanim.com",
+    "from": "team.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:17:22.296334",
+    "status": "SENT"
+  },
+  {
+    "to": "aureliomaps@fab.mil.br",
+    "from": "marketing.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:18:38.370075",
+    "status": "SENT"
+  },
+  {
+    "to": "avellan@telecoms.com",
+    "from": "founder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:19:53.796077",
+    "status": "SENT"
+  },
+  {
+    "to": "azman@banking.com",
+    "from": "cofounder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:21:16.092049",
+    "status": "SENT"
+  },
+  {
+    "to": "macleod@c-ventures.nl",
+    "from": "cofounder1.parshwapower@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T07:22:54.388309",
+    "status": "SENT"
+  },
+  {
+    "to": "aviyoktan@gmail.com",
+    "from": "techhp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:24:43.488359",
+    "status": "SENT"
+  },
+  {
+    "to": "aven@oil.com",
+    "from": "techxp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:26:01.452606",
+    "status": "SENT"
+  },
+  {
+    "to": "azman_hashim@banking.com",
+    "from": "kumarpalporwal8@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:27:19.961197",
+    "status": "SENT"
+  },
+  {
+    "to": "michele_buck@thehersheycompany.com",
+    "from": "superreachconsultant@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T07:28:52.132933",
+    "status": "SENT"
+  },
+  {
+    "to": "ayman.okasha@al-majid.com",
+    "from": "trillionmemberclub@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:30:11.578103",
+    "status": "SENT"
+  },
+  {
+    "to": "axelcolindres@mindef.mil.gt",
+    "from": "jainakshita876@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:31:54.414419",
+    "status": "SENT"
+  },
+  {
+    "to": "azim.hussaini@mod.gov.af",
+    "from": "hydronext6@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:33:08.358143",
+    "status": "SENT"
+  },
+  {
+    "to": "azimpremji@softwareservices.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:34:44.715306",
+    "status": "SENT"
+  },
+  {
+    "to": "m.gularte@brf-global.com",
+    "from": "founder.heatbolt@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T07:36:03.268999",
+    "status": "SENT"
+  },
+  {
+    "to": "axel_stawski@realestate.com",
+    "from": "git.kumarpalporwal98@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:37:20.959049",
+    "status": "SENT"
+  },
+  {
+    "to": "avramglazer@manchester.com",
+    "from": "cofounder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:38:34.088958",
+    "status": "SENT"
+  },
+  {
+    "to": "b.benetton@fashion.com",
+    "from": "team.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:40:00.110992",
+    "status": "SENT"
+  },
+  {
+    "to": "avanmazijk@shoprite.co.za",
+    "from": "marketing.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:41:45.836088",
+    "status": "SENT"
+  },
+  {
+    "to": "aydin@felicis.comvas",
+    "from": "founder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:43:05.807686",
+    "status": "SENT"
+  },
+  {
+    "to": "axel@realestate.com",
+    "from": "cofounder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:44:23.540383",
+    "status": "SENT"
+  },
+  {
+    "to": "avnish@acubecapital.com",
+    "from": "cofounder1.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:45:58.459207",
+    "status": "SENT"
+  },
+  {
+    "to": "avnish@z47.com",
+    "from": "techhp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:47:45.644839",
+    "status": "SENT"
+  },
+  {
+    "to": "avmurthy@vsnl.com",
+    "from": "techxp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:49:08.422641",
+    "status": "SENT"
+  },
+  {
+    "to": "austria-attache@mod.gov.az",
+    "from": "kumarpalporwal8@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:50:44.251700",
+    "status": "SENT"
+  },
+  {
+    "to": "customercare@mothersrecipe.com",
+    "from": "superreachconsultant@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T07:52:33.325946",
+    "status": "SENT"
+  },
+  {
+    "to": "avnrecords@nic.in",
+    "from": "trillionmemberclub@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:53:43.861434",
+    "status": "SENT"
+  },
+  {
+    "to": "avnish@z47.com42orios",
+    "from": "jainakshita876@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:55:11.782308",
+    "status": "SENT"
+  },
+  {
+    "to": "avitalso@etoro.com",
+    "from": "hydronext6@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:56:41.936279",
+    "status": "SENT"
+  },
+  {
+    "to": "b.aggarwal@ridehailingapp.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:58:31.208254",
+    "status": "SENT"
+  },
+  {
+    "to": "b.armstrong@cryptocurrency.com",
+    "from": "founder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T07:59:59.170322",
+    "status": "SENT"
+  },
+  {
+    "to": "ay.cj.brigcinco@fach.mil.cl",
+    "from": "git.kumarpalporwal98@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:01:26.695618",
+    "status": "SENT"
+  },
+  {
+    "to": "azakihasan_ama@masaood.com",
+    "from": "cofounder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:02:50.034333",
+    "status": "SENT"
+  },
+  {
+    "to": "austen@cargill.com",
+    "from": "team.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:04:22.204396",
+    "status": "SENT"
+  },
+  {
+    "to": "azilka@khoslaventures.com",
+    "from": "marketing.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:06:06.825905",
+    "status": "SENT"
+  },
+  {
+    "to": "e.scanlon@kerry.com",
+    "from": "founder.parshwapower@gmail.com",
+    "type": "followup",
+    "seq": 3,
+    "timestamp": "2027-01-02T08:07:43.939330",
+    "status": "SENT"
+  },
+  {
+    "to": "azlizam@mod.gov.my",
+    "from": "cofounder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:09:23.252899",
+    "status": "SENT"
+  },
+  {
+    "to": "azzam.omer@al-majid.com",
+    "from": "cofounder1.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:11:15.892440",
+    "status": "SENT"
+  },
+  {
+    "to": "aziz_akhannouch@petroleumdiversified.com",
+    "from": "techhp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:12:23.107942",
+    "status": "SENT"
+  },
+  {
+    "to": "aviegener@plumbinghvac.com",
+    "from": "techxp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:13:31.535335",
+    "status": "SENT"
+  },
+  {
+    "to": "b.artemenko@fordfoundation.org",
+    "from": "kumarpalporwal8@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:14:50.172759",
+    "status": "SENT"
+  },
+  {
+    "to": "avnish@matrixpartners.insamir",
+    "from": "superreachconsultant@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:16:32.543136",
+    "status": "SENT"
+  },
+  {
+    "to": "awais.haq@alfahim.ae",
+    "from": "trillionmemberclub@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:17:47.438919",
+    "status": "SENT"
+  },
+  {
+    "to": "avarna.goenka@rpsg.inventure",
+    "from": "jainakshita876@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:19:04.584145",
+    "status": "SENT"
+  },
+  {
+    "to": "aziz.safi@mod.gov.af",
+    "from": "hydronext6@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:20:16.469478",
+    "status": "SENT"
+  },
+  {
+    "to": "b.bangur@cement.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:21:34.047492",
+    "status": "SENT"
+  },
+  {
+    "to": "ayman.ali@almarai.com",
+    "from": "founder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:22:53.683739",
+    "status": "SENT"
+  },
+  {
+    "to": "awingair-mod@nic.in",
+    "from": "git.kumarpalporwal98@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:24:24.985977",
+    "status": "SENT"
+  },
+  {
+    "to": "awang@vt.edu",
+    "from": "cofounder.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:26:01.241143",
+    "status": "SENT"
+  },
+  {
+    "to": "awilhelmsen@cruiseships.com",
+    "from": "team.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:27:26.625922",
+    "status": "SENT"
+  },
+  {
+    "to": "avetisyanma@mil.am",
+    "from": "marketing.heatbolt@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:28:40.950983",
+    "status": "SENT"
+  },
+  {
+    "to": "avandevender@foundersfund.com",
+    "from": "founder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:30:26.465995",
+    "status": "SENT"
+  },
+  {
+    "to": "avetikkerobyan@mil.am",
+    "from": "cofounder.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:31:43.680010",
+    "status": "SENT"
+  },
+  {
+    "to": "b.beveridge@vodka.com",
+    "from": "cofounder1.parshwapower@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:33:00.208206",
+    "status": "SENT"
+  },
+  {
+    "to": "axxe@alfahim.com",
+    "from": "techhp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:34:45.158578",
+    "status": "SENT"
+  },
+  {
+    "to": "avnish@z47.vcz",
+    "from": "techxp.kunaljain@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:36:00.883931",
+    "status": "SENT"
+  },
+  {
+    "to": "austingk@endeavorco.com",
+    "from": "kumarpalporwal8@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:37:37.135973",
+    "status": "SENT"
+  },
+  {
+    "to": "donnie_king@tyson.com",
+    "from": "superreachconsultant@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T08:38:44.024797",
+    "status": "SENT"
+  },
+  {
+    "to": "avillela@banking.com",
+    "from": "trillionmemberclub@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:40:22.040607",
+    "status": "SENT"
+  },
+  {
+    "to": "axeloberwelland@candy.com",
+    "from": "jainakshita876@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:41:58.786440",
+    "status": "SENT"
+  },
+  {
+    "to": "austin@wiserpartners.com",
+    "from": "hydronext6@gmail.com",
+    "type": "fresh",
+    "seq": 1,
+    "timestamp": "2027-01-02T08:43:24.322837",
+    "status": "SENT"
+  },
+  {
+    "to": "m.buck@thehersheycompany.com",
+    "from": "teambrandvibes@gmail.com",
+    "type": "followup",
+    "seq": 2,
+    "timestamp": "2027-01-02T08:44:43.160508",
+    "status": "SENT"
+  }
+]
